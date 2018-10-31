@@ -12,6 +12,9 @@ Here's a list of Fennel codebases you might be interested in:
 * [Goo Runner](https://gitlab.com/technomancy/goo-runner)
 * [Liquid Runner](https://gitlab.com/technomancy/liquid-runner/tree/fennel)
 
+* [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
+* [TIC-80 Demo](https://tic.computer/play?cart=659) if you want to try something [more retro](https://tic.computer)
+
 ## Other
 
 * [P'engbot](https://gitlab.com/technomancy/pengbot) An IRC bot, active in `#fennel` on freenode

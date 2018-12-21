@@ -7,10 +7,12 @@ Here's a list of Fennel codebases you might be interested in:
 * [EXO_encounter 667](https://gitlab.com/technomancy/exo-encounter-667)
 * [Always Kill your Heroes](https://gitlab.com/alexjgriffith/always-kill-your-heroes)
 * [Slime the World](https://github.com/TsarFox/slime-the-world)
+* [Slimers Dungeon](https://github.com/akaml/Slimers-Dungeon)
 * [Gravity Fall](https://github.com/verma/gravity-fall)
 * [Frog Collect Cheese](https://cdaddr.itch.io/frog-collect-cheese)
 * [Goo Runner](https://gitlab.com/technomancy/goo-runner)
 * [Liquid Runner](https://gitlab.com/technomancy/liquid-runner/tree/fennel)
+* [Bussard](https://git.sr.ht/~technomancy/bussard)
 
 * [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
 * [TIC-80 Demo](https://tic.computer/play?cart=659) if you want to try something [more retro](https://tic.computer)
@@ -20,6 +22,7 @@ Here's a list of Fennel codebases you might be interested in:
 * [P'engbot](https://gitlab.com/technomancy/pengbot) An IRC bot, active in `#fennel` on freenode
 * [Polywell](https://gitlab.com/technomancy/polywell/tree/fennel) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
+* [anise](https://github.com/bb010g/anise) utility library
 
 ## Project ideas
 

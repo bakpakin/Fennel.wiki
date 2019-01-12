@@ -19,8 +19,9 @@ Here's a list of Fennel codebases you might be interested in:
 
 ## Other
 
-* [P'engbot](https://gitlab.com/technomancy/pengbot) An IRC bot, active in `#fennel` on freenode
-* [Polywell](https://gitlab.com/technomancy/polywell/tree/fennel) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
+* [P'engbot](https://git.sr.ht/~technomancy/pengbot) An IRC bot, active in `#fennel` on freenode
+* [Polywell](https://git.sr.ht/~technomancy/polywell) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
+* [Shevek](https://git.sr.ht/~technomancy/shevek) An [nREPL](https://nrepl.org/nrepl/beyond_clojure.html) client
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
 * [anise](https://github.com/bb010g/anise) utility library
 

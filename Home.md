@@ -28,5 +28,4 @@ Here's a list of Fennel codebases you might be interested in:
 ## Project ideas
 
 * **activitypub client**: [Federated social networking](https://activitypub.rocks) is where it's at
-* **pattern matching macro**: [a post on implementing it in scheme](https://blog.theincredibleholk.org/blog/2013/02/11/matching-patterns-with-scheme/)
 * **fennel on luerl**: Why not interop with Erlang via [luerl](https://github.com/rvirding/luerl/issues/91)?

@@ -26,6 +26,7 @@ Here's a list of Fennel codebases you might be interested in:
 * [anise](https://github.com/bb010g/anise) utility library
 * [Takver](https://git.sr.ht/~technomancy/takver) Fennel program REPL for microcontrollers
 * [Jeejah](https://gitlab.com/technomancy/jeejah) An nREPL server for Fennel and Lua.
+* [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 
 ## Project ideas
 

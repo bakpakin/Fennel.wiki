@@ -29,3 +29,6 @@ Here's a list of Fennel codebases you might be interested in:
 
 * **activitypub client**: [Federated social networking](https://activitypub.rocks) is where it's at
 * **fennel on luerl**: Why not interop with Erlang via [luerl](https://github.com/rvirding/luerl/issues/91)?
+* **matrix bot**: Or library for accessing Matrix protocol
+* **shell/process library**: macros for shelling out to programs as if they were functions
+* **round-trip from lua to fennel**: a library to turn Lua code into Fennel (might need changes to fennel compiler)

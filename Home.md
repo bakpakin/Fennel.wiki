@@ -24,6 +24,9 @@ Here's a list of Fennel codebases you might be interested in:
 * [Shevek](https://git.sr.ht/~technomancy/shevek) An [nREPL](https://nrepl.org/nrepl/beyond_clojure.html) client
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
 * [anise](https://github.com/bb010g/anise) utility library
+* [Takver](https://git.sr.ht/~technomancy/takver) Fennel program REPL for microcontrollers
+* [Jeejah](https://gitlab.com/technomancy/jeejah) An nREPL server for Fennel and Lua.
+* [Shevek](https://git.sr.ht/~technomancy/shevek) nREPL client for Fennel
 
 ## Project ideas
 

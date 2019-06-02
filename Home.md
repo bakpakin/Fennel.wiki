@@ -36,3 +36,4 @@ Here's a list of Fennel codebases you might be interested in:
 * **shell/process library**: macros for shelling out to programs as if they were functions
 * **fnl-fmt**: formatter that preserves comments
 * **round-trip from lua to fennel**: a library to turn Lua code into Fennel (might need changes to fennel compiler)
+* add support for **multiple versions of Fennel** to the web repl on fennel-lang.org

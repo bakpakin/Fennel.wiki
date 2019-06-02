@@ -6,6 +6,9 @@ Here's a list of Fennel codebases you might be interested in:
 
 * [EXO_encounter 667](https://gitlab.com/technomancy/exo-encounter-667)
 * [Always Kill your Heroes](https://gitlab.com/alexjgriffith/always-kill-your-heroes)
+* [This is my Mech](https://gitlab.com/emmabukacek/this-is-my-mech)
+* [Hats in the Deep](https://notabug.org/selfsame/aaa)
+* [Fallen](https://gitlab.com/alexjgriffith/fallen)
 * [Slime the World](https://github.com/TsarFox/slime-the-world)
 * [Slimers Dungeon](https://github.com/akaml/Slimers-Dungeon)
 * [Gravity Fall](https://github.com/verma/gravity-fall)

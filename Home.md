@@ -16,6 +16,7 @@ Here's a list of Fennel codebases you might be interested in:
 * [Goo Runner](https://gitlab.com/technomancy/goo-runner)
 * [Liquid Runner](https://gitlab.com/technomancy/liquid-runner/tree/fennel)
 * [Bussard](https://git.sr.ht/~technomancy/bussard)
+* [Backpackless](https://awkravchuk.itch.io/backpackless)
 
 * [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
 * [TIC-80 Demo](https://tic.computer/play?cart=659) if you want to try something [more retro](https://tic.computer)

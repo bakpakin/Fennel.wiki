@@ -32,12 +32,20 @@ Here's a list of Fennel codebases you might be interested in:
 * [Jeejah](https://gitlab.com/technomancy/jeejah) An nREPL server for Fennel and Lua.
 * [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 
+## Tools
+
+These tools support Fennel right out of the box:
+
+* [cloc](https://github.com/AlDanial/cloc/issues/338) (count lines of code)
+* [pygments](https://bitbucket.org/birkenfeld/pygments-main/pull-requests/783) (syntax highlighting)
+* [TIC-80](https://github.com/nesbox/TIC-80/pull/597) (fantasy retro game console)
+* [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
+
 ## Project ideas
 
 * **activitypub client**: [Federated social networking](https://activitypub.rocks) is where it's at
 * **fennel on luerl**: Why not interop with Erlang via [luerl](https://github.com/rvirding/luerl/issues/91)?
 * **matrix bot**: Or library for accessing Matrix protocol
 * **shell/process library**: macros for shelling out to programs as if they were functions
-* **fnl-fmt**: formatter that preserves comments
 * **round-trip from lua to fennel**: a library to turn Lua code into Fennel (might need changes to fennel compiler)
 * add support for **multiple versions of Fennel** to the web repl on fennel-lang.org

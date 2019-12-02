@@ -10,7 +10,6 @@ Here's a list of Fennel codebases you might be interested in:
 * [Hats in the Deep](https://notabug.org/selfsame/aaa)
 * [Fallen](https://gitlab.com/alexjgriffith/fallen)
 * [Slime the World](https://github.com/TsarFox/slime-the-world)
-
 * [Slimers Dungeon](https://github.com/akaml/Slimers-Dungeon)
 * [Gravity Fall](https://github.com/verma/gravity-fall)
 * [Frog Collect Cheese](https://cdaddr.itch.io/frog-collect-cheese)

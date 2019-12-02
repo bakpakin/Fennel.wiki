@@ -10,6 +10,7 @@ Here's a list of Fennel codebases you might be interested in:
 * [Hats in the Deep](https://notabug.org/selfsame/aaa)
 * [Fallen](https://gitlab.com/alexjgriffith/fallen)
 * [Slime the World](https://github.com/TsarFox/slime-the-world)
+
 * [Slimers Dungeon](https://github.com/akaml/Slimers-Dungeon)
 * [Gravity Fall](https://github.com/verma/gravity-fall)
 * [Frog Collect Cheese](https://cdaddr.itch.io/frog-collect-cheese)
@@ -40,6 +41,12 @@ These tools support Fennel right out of the box:
 * [pygments](https://bitbucket.org/birkenfeld/pygments-main/pull-requests/783) (syntax highlighting)
 * [TIC-80](https://github.com/nesbox/TIC-80/pull/597) (fantasy retro game console)
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
+
+## Configuration/dot files
+
+Use Fennel instead of Lua to configure/script your software:
+
+* [awesome-wm](https://gist.github.com/christoph-frick/d3949076ffc8d23e9350d3ea3b6e00cb) (How to use Fennel to configure the window manager [awesome](https://awesomewm.org/))
 
 ## Project ideas
 

@@ -23,13 +23,12 @@ Here's a list of Fennel codebases you might be interested in:
 
 ## Other
 
-* [P'engbot](https://git.sr.ht/~technomancy/pengbot) An IRC bot, active in `#fennel` on freenode
+* [P'engbot](https://git.sr.ht/~technomancy/pengbot) An IRC and Fediverse bot, active in `#fennel` on freenode
 * [Polywell](https://git.sr.ht/~technomancy/polywell) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
 * [Shevek](https://git.sr.ht/~technomancy/shevek) An [nREPL](https://nrepl.org/nrepl/beyond_clojure.html) client
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
 * [anise](https://github.com/bb010g/anise) utility library
 * [Takver](https://git.sr.ht/~technomancy/takver) Fennel program REPL for microcontrollers
-* [Jeejah](https://gitlab.com/technomancy/jeejah) An nREPL server for Fennel and Lua.
 * [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 * [Spacehammer](https://github.com/agzam/spacehammer) a [Hammerspoon](https://www.hammerspoon.org) config inspired by [Spacemacs](https://www.spacemacs.org)
 
@@ -38,6 +37,7 @@ Here's a list of Fennel codebases you might be interested in:
 These tools support Fennel right out of the box:
 
 * [cloc](https://github.com/AlDanial/cloc/issues/338) (count lines of code)
+* [Jeejah](https://gitlab.com/technomancy/jeejah) An nREPL server for Fennel and Lua
 * [pygments](https://bitbucket.org/birkenfeld/pygments-main/pull-requests/783) (syntax highlighting)
 * [TIC-80](https://github.com/nesbox/TIC-80/pull/597) (fantasy retro game console)
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
@@ -50,7 +50,6 @@ Use Fennel instead of Lua to configure/script your software:
 
 ## Project ideas
 
-* **activitypub client**: [Federated social networking](https://activitypub.rocks) is where it's at
 * **fennel on luerl**: Why not interop with Erlang via [luerl](https://github.com/rvirding/luerl/issues/91)?
 * **matrix bot**: Or library for accessing Matrix protocol
 * **shell/process library**: macros for shelling out to programs as if they were functions

@@ -48,3 +48,9 @@ necessitate the rest of it being done in one fell swoop.
 ## ☐ Remaining special forms
 
 Possibly these can be rewritten in terms of the `lua` special?
+
+## ⛞ Test suite
+
+The core is written in Lua, and the more "outer" things are tested in
+Fennel. We can precompile the core tests into Lua, but until we do
+that, we need them not to rely upon the things that they are testing.

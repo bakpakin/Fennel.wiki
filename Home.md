@@ -2,12 +2,10 @@ Welcome to the Fennel wiki!
 
 Here's a list of Fennel codebases you might be interested in:
 
-## Games
+## LÖVE Games
 
 * [EXO_encounter 667](https://gitlab.com/technomancy/exo-encounter-667)
 * [Always Kill your Heroes](https://gitlab.com/alexjgriffith/always-kill-your-heroes)
-* [This is my Mech](https://gitlab.com/emmabukacek/this-is-my-mech)
-* [Hats in the Deep](https://notabug.org/selfsame/aaa)
 * [Fallen](https://gitlab.com/alexjgriffith/fallen)
 * [Slime the World](https://github.com/TsarFox/slime-the-world)
 * [Slimers Dungeon](https://github.com/akaml/Slimers-Dungeon)
@@ -16,10 +14,22 @@ Here's a list of Fennel codebases you might be interested in:
 * [Goo Runner](https://gitlab.com/technomancy/goo-runner)
 * [Liquid Runner](https://gitlab.com/technomancy/liquid-runner/tree/fennel)
 * [Bussard](https://git.sr.ht/~technomancy/bussard)
-* [Backpackless](http://github.com/lockie/backpackless)
+* [Backpackless](https://github.com/lockie/backpackless)
 * [Energize!](https://github.com/noisesmith/energize/)
+* [Apocalypse Meow](https://alexjgriffith.itch.io/apocalypse-meow)
+* [Tremendous Quest IV](https://git.sr.ht/~technomancy/tremendous-quest-iv)
+
 * [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
-* [TIC-80 Demo](https://tic.computer/play?cart=659) if you want to try something [more retro](https://tic.computer)
+
+## TIC-80 Games
+
+* [Amethyst Waters](https://stefandevai.itch.io/amethyst-waters)
+* [This is my Mech](https://gitlab.com/emmabukacek/this-is-my-mech)
+* [Hats in the Deep](https://notabug.org/selfsame/aaa)
+* [xenoamob](https://ergodicbreak.itch.io/xenoamob)
+* [Conway's Game of Life](https://tic.computer/play?cart=656)
+
+* [TIC-80 Fennel project skeleton](https://github.com/stefandevai/fennel-tic80-game)
 
 ## Other
 

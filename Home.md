@@ -51,6 +51,7 @@ These tools support Fennel right out of the box:
 * [pygments](https://bitbucket.org/birkenfeld/pygments-main/pull-requests/783) (syntax highlighting)
 * [TIC-80](https://github.com/nesbox/TIC-80/pull/597) (fantasy retro game console)
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
+* [toAPK](https://gitlab.com/Durrendal/toAPK.git) Alpine APKBUILD Conversion Tool
 
 ## Configuration/dot files
 

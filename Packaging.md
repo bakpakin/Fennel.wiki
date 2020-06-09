@@ -2,7 +2,7 @@
 
 Fennel is currently packaged & maintained on the following distributions
 
-* Alpine Linux (Maintainer: Will Sinatra <wpsinatra@gmail.com>
+* Alpine Linux (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
 * Arch Linux (Maintainer: Katie Wolfe <wolfe@katie.host>)
 * Debian Linux (Maintainer: Elana Hashman <ehashman@debian.org>)
 

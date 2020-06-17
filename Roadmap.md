@@ -35,18 +35,18 @@ only annoyance is that the mapped function takes an extra arg.
 We might also consider an `imap` macro that operates on iterators
 instead of tables.
 
-## Extensible Compiler Checks
-
-There are a couple ideas for static analysis steps we would love to
-support that might not be a good fit to include in Fennel itself. We
-should include a compiler API that will allow 3rd-party code to
-perform checks such as [module field existence](https://p.hagelb.org/fennel-module-fields.html)
- or [module function arity](https://p.hagelb.org/fennel-module-arity.html).
-
 ## Expanding the Metadata API
 
 We could use a couple more macros to make programmatic interaction
 with metadata better.
+
+We might also consider moving AST metadata to use the same system; the
+current system is a bit of a mishmash since lists and non-list tables
+are treated differently.
+
+## Extensible Compiler Checks
+
+Moved to a separate [plugins page](Plugins).
 
 ## Fennel-in-Fennel
 

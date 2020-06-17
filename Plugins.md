@@ -1,5 +1,3 @@
-# Plugins
-
 This document sketches out a proposed high-level design for a plugin system
 to allow the compiler to be extended in ways beyond just macros;
 implementation is currently happening on the `plugin` branch. On this branch
@@ -7,7 +5,9 @@ you can activate a plugin by adding `--compiler-plugin myplugin.fnl` as a
 command-line argument.
 
 A plugin is a table which contains functions that get called by the compiler
-at various extension points in the compilation process.
+at various extension points in the compilation process. At this time the
+return value is always ignored; plugins typically act by throwing errors when
+they detect problems.
 
 The interface for compiler plugins is necessarily coupled somewhat closely
 with the implementation of the compiler itself, so the plugin system is
@@ -15,7 +15,8 @@ probably going to be the most volatile and least stable part of Fennel.
 
 ## Example
 
-For a sample plugin, see [linter.fnl](https://github.com/bakpakin/Fennel/blob/plugin/linter.fnl).
+See [linter.fnl](https://github.com/bakpakin/Fennel/blob/plugin/linter.fnl) and
+[fennelfriend.fnl](https://github.com/bakpakin/Fennel/blob/plugin/fennelfriend.fnl).
 
 ## Extension points
 

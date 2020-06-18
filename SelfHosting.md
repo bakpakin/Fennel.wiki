@@ -1,5 +1,3 @@
-# Self Hosting
-
 One long-term goal of Fennel is to make it so that Fennel is written
 in itself. This presents several challenges, but we have taken an
 incremental approach that has allowed us to ship several pieces

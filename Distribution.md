@@ -1,7 +1,5 @@
-# Distribution
-
 Because Fennel can be used in so many different contexts, it can be
-difficult to know how to package your code so it can be used by
+difficult to know how to prepare your code so it can be used by
 others. Here is a selection of different methods and tips for how to
 work with them:
 
@@ -9,8 +7,9 @@ work with them:
 
 For certain kinds of programs, you don't need any fancy distribution
 mechanism beyond simply running from a source checkout. In this case
-it's best to simply include a copy of `fennel` and `fennel.lua` in
-your repository, and possibly `fennelview.lua`.
+it's best to simply include a copy of the standalone `fennel` Lua
+script (from running `make fennel` in the Fennel codebase) in your
+repository.
 
 For instance, the [pengbot][pengbot] IRC bot can be run just by
 executing `make run` in a source checkout:
@@ -28,10 +27,15 @@ compile it to Lua and put a `#!/usr/bin/env lua` shebang at the top of
 the file output.
 
     $ echo "#!/usr/bin/env lua" > myprogram
-    $ fennel --compile myprogram.fnl >> myprogram
+    $ fennel --require-as-include --compile myprogram.fnl >> myprogram
     $ chmod 755 myprogram
 
-If you do have 3rd-party libraries, it gets trickier. Depending on who
+The `--require-as-include` flag will make it so your compiled program
+includes any files required directly. It will not include transitive
+requires from Lua, so you may need to directly require some of those
+modules which you wouldn't otherwise need.
+
+If you do have dependencies on C code, it gets trickier. Depending on who
 you're distributing to, you can recommend in your documentation (or in
 a load error message) that your users install the libraries using
 `apt`, `luarocks`, etc, and distribute your file as per above. 

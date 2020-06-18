@@ -7,7 +7,8 @@ command-line argument.
 A plugin is a table which contains functions that get called by the compiler
 at various extension points in the compilation process. At this time the
 return value is always ignored; plugins typically act by throwing errors when
-they detect problems.
+they detect problems. Plugins are loaded in
+[compiler scope](https://fennel-lang.org/reference#compiler-api).
 
 The interface for compiler plugins is necessarily coupled somewhat closely
 with the implementation of the compiler itself, so the plugin system is

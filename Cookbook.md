@@ -11,4 +11,10 @@ The Fennel Cookbook is a list of small code examples.
 
 ## Libraries
 
-* TODO: lume and luafun examples, at least
+* [lume](Cookbook-lume) (general-purpose utility library)
+* TODO: luafun, lunatest, and others
+* TODO: database access?
+
+## General tasks
+
+* TODO: working with tables, strings, file I/O

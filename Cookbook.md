@@ -1,4 +1,6 @@
-The Fennel Cookbook is a list of small code examples.
+The Fennel Cookbook is a list of small code examples for the Fennel
+programming language. It is not a cookbook for [making food using the
+spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 ## Games
 
@@ -7,7 +9,8 @@ The Fennel Cookbook is a list of small code examples.
 
 ## Web
 
-* TODO: making web requests, openresty stuff?
+* [HTTP Request](Cookbook-http)
+* TODO: other HTTP clients, openresty stuff?
 
 ## Libraries
 

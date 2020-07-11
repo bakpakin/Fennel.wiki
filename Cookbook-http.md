@@ -1,40 +1,58 @@
-The most common way to make web requests is using LuaSec, but the
-API is somewhat strange.
-
-**Note**: older versions of LuaSocket had a disastrous bug where you
-could make a request to an `https` URL and it would silently downgrade
-it to `http` without encryption. Make sure your version doesn't have
-that bug! Consider making some test requests to URLs like
-https://expired.badssl.com/ to make sure the client throws an error as
-it should rather than allowing connections to insecure hosts.
-
-The `ltn12` module comes from LuaSocket and allows you to describe
-with some flexibility various sources and sinks which may provide
-streamed input and output.
+Your best bet for making HTTP calls is thru [curl](https://github.com/Lua-cURL/Lua-cURLv3/).
 
 This code assumes you're interacting with a JSON-based API. We use
-`dkjson` here because it's pure-lua, which eases packaging.
+[dkjson](http://dkolf.de/src/dkjson-lua.fsl/home) here because it's
+pure-lua, which eases distribution.
 
 ```clj
-(local https (require :ssl.https))
-(local ltn12 (require :ltn12))
-(local json (require :dkjson))
+(include :cURL.impl.cURL) ; only necessary for standalone builds
+(local curl (require :cURL))
+(local view (require :fennelview))
 
-(λ request [url ?method ?headers ?body]
-  (let [out [] ; table to store response in
-        source (-?> ?body json.encode ltn12.source.string)
-        (_ status _ msg) (https.request {:url url
-                                         :method (or ?method :GET)
-                                         :headers ?headers
-                                         :source source
-                                         :sink (ltn12.sink.table out)})
-        response (table.concat out "\n")]
-    (assert (< status 300) (.. msg " " response))
-    (json.decode response)))
-
-(when (pcall request "https://wrong.host.badssl.com")
-  (error "Allowed request to insecure site: wrong.host.badssl.com"))
+(λ request [url]
+  (let [out []]
+    (with-open [h (curl.easy {:url url
+                              :httpheader ["User-Agent: Fennel example"]
+                              :writefunction {:write #(table.insert out $2)}})]
+      (h:perform))
+    (json.decode (table.concat out "\n"))))
 ```
 
-**Note** LuaSec does not work with Fennel's `--compile-binary` option,
-  so it is not a good choice for distributing standalone executables.
+Building an executable is a little more complicated when you have a C
+library as a dependency, but luckily in this case it is not too bad
+with the `--compile-binary` and `--native-module` Fennel options.
+
+Clone this fork of [Lua-cURLv3](https://github.com/technomancy/Lua-cURLv3) into
+your repository and use the `makefile-add-static` branch. (In the
+future this should get merged into the main repository.)
+
+The `STATIC_LUA_LIB` and `LUA_INCLUDE_DIR` variables will need to be
+adjusted depending on your platform; the values below are for
+Debian-based systems using Lua 5.3.
+
+```Makefile
+LUA ?= 5.3
+
+STATIC_LUA_LIB ?= /usr/lib/x86_64-linux-gnu/liblua$(LUA).a
+LUA_INCLUDE_DIR ?= /usr/include/lua$(LUA)
+
+LUA_PATH="?.lua;Lua-cURLv3/src/lua/?.lua"
+
+http-bin: http.fnl Lua-cURLv3/lcurl.a
+	CC_OPTS="-lcurl" LUA_PATH=$(LUA_PATH) fennel --compile-binary $< $@ \
+		$(STATIC_LUA_LIB) $(LUA_INCLUDE_DIR) \
+		--native-module Lua-cURLv3/lcurl.a
+	chmod 755 $@
+
+Lua-cURLv3/lcurl.a:
+	make -C Lua-cURLv3/ lcurl.a LUA_IMPL=$(LUA) LUA_INC=$(LUA_INCLUDE_DIR)
+
+.PHONY: clean run
+```
+
+The `http-bin` executable produced will run on any system that has
+Curl installed, but it does not need to have Lua, Fennel, or the
+Lua-curl bindings.
+
+For a complete example see the
+[fennel-http-example](https://git.sr.ht/~technomancy/fennel-http-example) repo.

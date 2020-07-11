@@ -7,7 +7,6 @@ pure-lua, which eases distribution.
 ```clj
 (include :cURL.impl.cURL) ; only necessary for standalone builds
 (local curl (require :cURL))
-(local view (require :fennelview))
 
 (λ request [url]
   (let [out []]

@@ -11,12 +11,14 @@ Fennel is officially supported on:
 
 Fennel works but isn't officially supported on:
 
-* [Fengari](https://fengari.io/) (JS port of the PUC implementation)
+* [Fengari](https://fengari.io/) (Javascript runtime)
 
 Fennel does not work on these due to bugs in the Lua implementations:
 
-* [luerl](https://github.com/rvirding/luerl/issues/91)
-* [luaj](https://github.com/luaj/luaj/issues/6)
+* [luerl](https://github.com/rvirding/luerl/issues/91) (Erlang runtime)
+* [luaj](https://github.com/luaj/luaj/issues/6) (Java virtual machine)
+* [rembulan](https://github.com/mjanicek/rembulan/issues/17) (Java virtual machine)
+* [moonsharp](https://github.com/moonsharp-devs/moonsharp/issues/285) (.NET runtime)
 
 ## Tools
 

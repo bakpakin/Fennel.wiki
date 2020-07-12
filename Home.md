@@ -6,7 +6,7 @@ See a list of [codebases](Codebases) written in Fennel.
 
 Fennel is officially supported on:
 
-* [PUC Lua](https://www.lua.org) from 5.1 on
+* [PUC Lua](https://www.lua.org) versions 5.1, 5.2, 5.3, and 5.4
 * [LuaJIT](https://luajit.org)
 
 Fennel works but isn't officially supported on:
@@ -38,8 +38,6 @@ Use Fennel instead of Lua to configure/script your software:
 
 ## Project ideas
 
-* **fennel on luerl**: Why not interop with Erlang via [luerl](https://github.com/rvirding/luerl/issues/91)?
 * **matrix bot**: Or library for accessing Matrix protocol
 * **shell/process library**: macros for shelling out to programs as if they were functions
-* **round-trip from lua to fennel**: a library to turn Lua code into Fennel (might need changes to fennel compiler)
 * add support for **multiple versions of Fennel** to the web repl on fennel-lang.org

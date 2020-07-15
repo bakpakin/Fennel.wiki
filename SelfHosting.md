@@ -32,13 +32,13 @@ In 0.4.0 the `fennel` launcher script was replaced with a Fennel
 version, allowing `include` to be used to create a standalone file
 instead of loading a separate `fennelview.fnl` file at runtime.
 
-## ⛞ Test suite
+## ☑ Test suite
 
 The core is written in Lua, and the more "outer" things are tested in
 Fennel. We can precompile the core tests into Lua, but until we do
 that, we need them not to rely upon the things that they are testing.
 
-## ☐ Utils functions
+## ☑ Utils functions
 
 These are almost all just pure functions; very easy to port to Fennel.
 
@@ -67,7 +67,7 @@ Other functions:
 * debugOn
 * luaKeywords (not actually a function)
 
-## ☐ The Parser and Tokenizer
+## ☑ The Parser and Tokenizer
 
 This has not been integrated into Fennel itself, but a self-hosted
 implementation exists as part of
@@ -78,7 +78,7 @@ Only three functions are needed outside this module:
 * stringStream
 * parser
 
-## ☐ The Compiler
+## ☑ The Compiler
 
 This is the heart of the whole thing.
 
@@ -102,7 +102,7 @@ This is the heart of the whole thing.
 }
 ```
 
-## ☐ Special forms
+## ☑ Special forms
 
 Mostly this module just adds definitions to the `specials` field of
 the global scope table created in the previous section. However, some
@@ -117,7 +117,7 @@ work are also needed later on:
 * searchModule
 * doc
 
-## ☐ "outer"
+## ☑ "outer"
 
 In order to make this happen, we first need to split each of these
 sections above out into "pseudo-modules" which isolate and enforce
@@ -144,3 +144,11 @@ At that point each individual module can be ported on a case-by-case
 basis to Fennel and moved into the outer `fennel.fnl` file. We would
 keep the `fennel.lua` compiled output checked into the repo, and
 possibly a copy of the old pre-self-hosted compiler as well.
+
+## ☐ Cleanup tasks
+
+* ☐ Remove camelCasing from everywhere except public API
+* ☐ Convert as many specials as possible to macros
+* ☐ Remove all (lua :break) calls from compiler
+* ☐ Remove all early returns from compiler
+* ☐ Replace docSpecial with using special fn's own docstrings

@@ -21,10 +21,11 @@ run:
 
 ## Simple Scripts
 
-If you have a standalone Fennel script that doesn't use any 3rd-party
+If you have a standalone Fennel script that doesn't use any C
 libraries, the easiest way to distribute it for others to use is to
 compile it to Lua and put a `#!/usr/bin/env lua` shebang at the top of
-the file output.
+the file output. This will run on any system that already has Lua
+installed.
 
     $ echo "#!/usr/bin/env lua" > myprogram
     $ fennel --require-as-include --compile myprogram.fnl >> myprogram
@@ -38,19 +39,34 @@ modules which you wouldn't otherwise need.
 If you do have dependencies on C code, it gets trickier. Depending on who
 you're distributing to, you can recommend in your documentation (or in
 a load error message) that your users install the libraries using
-`apt`, `luarocks`, etc, and distribute your file as per above. 
+`apt`, `luarocks`, etc, and distribute your file as per above. Or you
+can compile a binary.
 
-## Static executable
+## Binary executable
 
-Another option would be using [luastatic][luastatic] to produce a
-self-contained executable. However, if you call certain C libraries
-this may not be an option; for instance, luasocket is difficult to
-link statically.
+If you want to distribute something that works on systems that don't
+already have Lua, you can compile a binary that includes Lua along
+with your program. You will have to compile a separate binary for every
+OS+architecture you want to support, but this can be completely
+standalone. You will need a compiled `liblua.a` archive as well as the
+development headers for Lua.
 
-Rough example:
+    $ fennel --compile-binary myprogram.fnl myprogram \
+        /usr/lib/x86_64-linux-gnu/liblua5.3.a /usr/include/lua5.3
 
-    $ mv fennel launcher.lua
-    $ luastatic launcher.lua fennel.lua fennelview.lua /usr/lib/x86_64-linux-gnu/libluajit-5.1.a -I /usr/include/luajit-2.0
+These are the paths you would use for Lua 5.3 on a Debian-based system.
+
+Installing `gcc-mingw-w64-i686` package and exporting `CC=i686-w64-mingw32-gcc`
+allows you to cross-compile Windows binaries from a Debian-based system,
+but you will need to check out Lua from source and build `liblua.a`
+for windows using `i686-w64-mingw32-gcc` first:
+
+    $ curl https://www.lua.org/ftp/lua-5.3.5.tar.gz | tar xz
+    $ make -C lua-5.3.5 mingw CC=i686-w64-mingw32-gcc # creates lua-5.3.5/src/liblua.a
+
+The --compile-binary method can also be used to distribute standalone
+programs that use C libraries; see the [Cookbook HTTP](Cookbook-http)
+page for details.
 
 ## LÖVE (love2d)
 

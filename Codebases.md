@@ -42,6 +42,7 @@ if you want to edit your game outside the TIC-80 editor.
 * [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 * [Spacehammer](https://github.com/agzam/spacehammer) a [Hammerspoon](https://www.hammerspoon.org) config inspired by [Spacemacs](https://www.spacemacs.org)
 * [Antifennel](https://git.sr.ht/~technomancy/antifennel) Compile Lua to Fennel
+* [fa](https://notabug.org/m455/fa) A command-line agenda
 
 ## Tools
 

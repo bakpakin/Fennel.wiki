@@ -12,6 +12,8 @@ Fennel is officially supported on:
 Fennel works but isn't officially supported on:
 
 * [Fengari](https://fengari.io/) (Javascript runtime)
+* [RaptorJIT](https://github.com/raptorjit/raptorjit/)
+  (Performance-focused LuaJIT fork)
 
 Fennel does not work on these due to bugs in the Lua implementations:
 

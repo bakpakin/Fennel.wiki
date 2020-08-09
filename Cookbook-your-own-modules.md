@@ -36,7 +36,7 @@ In my-program.fnl:
 (print (my-m.add-em 1 3))
 ~~~
 
-(**Note:** if using Lua 5.1 or older, use `package.loaders` instead of
+(**Note:** if using Lua 5.1, use `package.loaders` instead of
 `package.searchers`.)
 
 Make your program executable: `chmod +x my-program.fnl`, and run it:

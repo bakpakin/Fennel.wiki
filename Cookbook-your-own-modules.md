@@ -20,7 +20,7 @@ In lib/my-module.fnl:
 
 ;; This table is returned when you `require` the module.
 {: say-hi
- : add-em }
+ : add-em}
 ~~~
 
 In my-program.fnl:
@@ -33,7 +33,6 @@ In my-program.fnl:
 (local my-m (require :lib.my-module))
 
 (my-m.say-hi "Module")
-
 (print (my-m.add-em 1 3))
 ~~~
 

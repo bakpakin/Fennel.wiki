@@ -28,16 +28,11 @@ In my-program.fnl:
 ~~~clojure
 #!/usr/bin/env fennel
 
-(local fennel (require :fennel))
-(table.insert package.searchers fennel.searcher)
 (local my-m (require :lib.my-module))
 
 (my-m.say-hi "Module")
 (print (my-m.add-em 1 3))
 ~~~
-
-(**Note:** if using Lua 5.1, use `package.loaders` instead of
-`package.searchers`.)
 
 Make your program executable: `chmod +x my-program.fnl`, and run it:
 

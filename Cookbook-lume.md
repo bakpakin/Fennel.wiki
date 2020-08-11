@@ -7,6 +7,10 @@ functions like `map` and `reduce`.
 Most of Lume deals with sequence-type functions that operate on either
 sequential or key/value tables, but there are a few oddballs that don't.
 
+You can install Lume via luarocks, or else you can just download the
+lume.lua file from its repository and drop that into your project
+directory.
+
 ```clj
 (local lume (require :lume))
 

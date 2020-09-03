@@ -43,3 +43,4 @@ Use Fennel instead of Lua to configure/script your software:
 * **matrix bot**: Or library for accessing Matrix protocol
 * **shell/process library**: macros for shelling out to programs as if they were functions
 * add support for **multiple versions of Fennel** to the web repl on fennel-lang.org
+* Use Fennel to configure and extend the [vis](https://github.com/martanne/vis) text editor.

@@ -43,11 +43,3 @@ with metadata better.
 We might also consider moving AST metadata to use the same system; the
 current system is a bit of a mishmash since lists and non-list tables
 are treated differently.
-
-## Extensible Compiler Checks
-
-Moved to a separate [plugins page](Plugins).
-
-## Fennel-in-Fennel
-
-Moved to a separate [self hosting page](SelfHosting)

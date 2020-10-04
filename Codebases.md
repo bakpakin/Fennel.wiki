@@ -2,6 +2,8 @@ Here's a list of Fennel codebases you might be interested in:
 
 ## LÖVE Games
 
+Most Fennel games use [LÖVE](https://love2d.org), a powerful 2D game framework.
+
 * [EXO_encounter 667](https://gitlab.com/technomancy/exo-encounter-667)
 * [Always Kill your Heroes](https://gitlab.com/alexjgriffith/always-kill-your-heroes)
 * [Fallen](https://gitlab.com/alexjgriffith/fallen)
@@ -16,16 +18,22 @@ Here's a list of Fennel codebases you might be interested in:
 * [Energize!](https://github.com/noisesmith/energize/)
 * [Apocalypse Meow](https://alexjgriffith.itch.io/apocalypse-meow)
 * [Tremendous Quest IV](https://git.sr.ht/~technomancy/tremendous-quest-iv)
+* [Down Sheep](https://alexjgriffith.itch.io/downsheep)
+* [Yahtzee Adventure](https://cereale.itch.io/yahtzee-adventure)
 
 See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
 
 ## TIC-80 Games
 
+[TIC-80](https://tic80.com) offers a 1980s environment to craft retro games.
+
 * [Amethyst Waters](https://stefandevai.itch.io/amethyst-waters)
 * [This is my Mech](https://gitlab.com/emmabukacek/this-is-my-mech)
 * [Hats in the Deep](https://notabug.org/selfsame/aaa)
+* [Spilljackers](https://technomancy.itch.io/spilljackers)
 * [xenoamob](https://ergodicbreak.itch.io/xenoamob)
 * [Conway's Game of Life](https://tic.computer/play?cart=656)
+* [Minicast](https://technomancy.us/193) (43-line raycasting demo)
 
 See the
 [TIC-80 Fennel project skeleton](https://github.com/stefandevai/fennel-tic80-game)

@@ -20,4 +20,5 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 ## General tasks
 
+* [Parsing Fennel code](Cookbook-parser)
 * TODO: working with tables, strings, file I/O

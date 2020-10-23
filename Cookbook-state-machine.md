@@ -39,15 +39,8 @@
   (match (string.sub str i i)
     "" results ; done!
     "#" (parsers.pound str (+ i 1) (-> results (next-item) (add-char "#")))
-    "{" (parsers.curly str (+ i 1) (next-item results))
+    "{" (error "Curly braces must come after pound")
     char (parsers.base str (+ i 1) (add-char results char))))
-
-(fn parsers.curly [str i results]
-  (match (string.sub str i i)
-    "}" (parsers.begin str (+ i 1) (-> results (add-char "}") (next-item)))
-    "{" (error "Curly braces may not nest.")
-    "" (error "Incomplete curly!")
-    char (parsers.curly str (+ i 1) (add-char results char))))
 
 (fn parsers.pound [str i results]
   (match (string.sub str i i)
@@ -55,6 +48,13 @@
     "{" (parsers.curly str (+ i 1) (add-char results "{"))
     " " (parsers.begin str (+ i 1) (next-item results))
     char (parsers.pound str (+ i 1) (add-char results char))))
+
+(fn parsers.curly [str i results]
+  (match (string.sub str i i)
+    "}" (parsers.begin str (+ i 1) (-> results (add-char "}") (next-item)))
+    "{" (error "Curly braces may not nest.")
+    "" (error "Incomplete curly!")
+    char (parsers.curly str (+ i 1) (add-char results char))))
 
 (fn parsers.begin [str i results]
   (match (string.sub str i i)

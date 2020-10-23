@@ -18,7 +18,9 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 * TODO: luafun, lunatest, and others
 * TODO: database access?
 
-## General tasks
+## Parsing
 
-* [Parsing Fennel code](Cookbook-parser)
+* [Using Fennel's parser](Cookbook-parser)
+* [State-machine based parser](Cookbook-state-machine)
+
 * TODO: working with tables, strings, file I/O

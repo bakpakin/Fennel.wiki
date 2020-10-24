@@ -1,5 +1,3 @@
-# Fennel Cljlib
-
 Cljlib is an experimental library that brings a lot of stuff from Clojure's `core` library into Fennel.
 The source code can be found at https://gitlab.com/andreyorst/fennel-cljlib.
 

@@ -17,7 +17,7 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 * [[lume|Cookbook-lume]] - general-purpose utility library
 * TODO: luafun, lunatest, and others
 * TODO: database access?
-* [[Cljlib|Fennel-Cljlib]] - library that implements Clojure core functions
+* [[Cljlib|Cookbook-Fennel-Cljlib]] - library that implements Clojure core functions
 
 ## Parsing
 

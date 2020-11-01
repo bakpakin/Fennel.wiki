@@ -7,6 +7,7 @@ pure-lua, which eases distribution.
 ```clj
 (include :cURL.impl.cURL) ; only necessary for standalone builds
 (local curl (require :cURL))
+(local json (require :dkjson))
 
 (λ request [url]
   (let [out []]
@@ -21,9 +22,8 @@ Building an executable is a little more complicated when you have a C
 library as a dependency, but luckily in this case it is not too bad
 with the `--compile-binary` and `--native-module` Fennel options.
 
-Clone this fork of [Lua-cURLv3](https://github.com/technomancy/Lua-cURLv3) into
-your repository and use the `makefile-add-static` branch. (In the
-future this should get merged into the main repository.)
+Add [Lua-cURLv3](https://github.com/Lua-cURL/Lua-cURLv3) into
+your repository with a subtree or submodule.
 
 The `STATIC_LUA_LIB` and `LUA_INCLUDE_DIR` variables will need to be
 adjusted depending on your platform; the values below are for

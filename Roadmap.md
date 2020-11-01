@@ -3,6 +3,24 @@ Here are some things we might work on in future versions of Fennel.
 None of this should be interpreted as a commitment to land a specific
 feature, just a list of possibilities.
 
+## whole-table destructure
+
+Sometimes you want to destructure a table but you also want to have
+the entire table available too. In Clojure you can do:
+
+    (let [{abc :abc :as whole} {:abc 123}] (prn abc whole))
+
+That particular notation is not suitable for Fennel, but we should
+come up with an analogous feature, if we can come up with a syntax
+that works for it.
+
+## save bytecode in --compile-binary
+
+The `--compile-binary` command currently embeds your Fennel program as
+a byte array of source in a C file before compiling that to a
+binary. It would be more efficient to compile it to bytecode and embed
+the bytecode in the C source.
+
 ## Table macros
 
 We recently introduced `map` and `kvmap` to the compiler internals,

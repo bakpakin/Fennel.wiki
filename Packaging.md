@@ -2,28 +2,31 @@
 
 Fennel is currently packaged & maintained on the following distributions
 
-* Alpine Linux (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
-* Arch Linux (Maintainer: Katie Wolfe <wolfe@katie.host>)
+* [Alpine Linux](https://pkgs.alpinelinux.org/package/edge/community/x86/fennel) (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
+* [Arch Linux](https://aur.archlinux.org/packages/fennel/) (Maintainer: Katie Wolfe <wolfe@katie.host>)
+* [Fedora](https://fedora.pkgs.org/rawhide/fedora-x86_64/fennel-0.6.0-1.fc34.noarch.rpm.html) (Maintainer: Michel Salim)
 
 (If you're aware of other distributions, please add them herein!)
 
-# Building Fennel:
+# For Packagers:
+
+## Building Fennel:
 Fennel can be distributed as a compiled binary, or as a single-file Lua
 script. It's up to the person packaging to decide which makes more sense in
 context, but the main advantage of the binary is that it does not depend on
 having Lua installed on the box, and in the context of a package manager this
 is usually not particularly relevant.
 
-# Dependencies:
+## Dependencies:
 One of the following: lua5.1, lua5.2, lua5.3, lua5.4, or luajit
 
-# Make Dependencies:
+## Make Dependencies:
 You will need the dev headers for whatever Lua implementation it
 depends on if you decide to build Fennel as a compiled binary instead
 of a Lua script. For a Lua script simply depending on a Lua
 implementation is enough.
 
-## As a compiled binary:
+### As a compiled binary:
 Simply invoke the following in your build form:
 
     make fennel-bin
@@ -44,12 +47,12 @@ make fennel-bin STATIC_LUA_LIB=/usr/lib/liblua-5.3.so.0.0.0 LUA_INCLUDE_DIR=/usr
 
 Otherwise compilation on glibc and musl libc systems is the same.
 
-## As a Lua script:
+### As a Lua script:
 Simply invoke the following in your build form
 
     make fennel LUA=lua5.3 # or whichever Lua executable you prefer
 
-# Installing:
+## Installing:
 The following files should be accounted for in the Fennel package:
 
 * `fennel`: the executable

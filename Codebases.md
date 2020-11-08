@@ -51,6 +51,7 @@ if you want to edit your game outside the TIC-80 editor.
 * [Spacehammer](https://github.com/agzam/spacehammer) a [Hammerspoon](https://www.hammerspoon.org) config inspired by [Spacemacs](https://www.spacemacs.org)
 * [Antifennel](https://git.sr.ht/~technomancy/antifennel) Compile Lua to Fennel
 * [fa](https://git.m455.casa/m455/fa) A command-line agenda
+* [wg](https://git.m455.casa/m455/wg) A static website generator
 
 ## Tools
 

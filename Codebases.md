@@ -52,6 +52,7 @@ if you want to edit your game outside the TIC-80 editor.
 * [Antifennel](https://git.sr.ht/~technomancy/antifennel) Compile Lua to Fennel
 * [fa](https://git.m455.casa/m455/fa) A command-line agenda
 * [wg](https://git.m455.casa/m455/wg) A static website generator
+* [ffs](https://git.m455.casa/m455/ffs) A file system library that doesn't require LuaRocks
 
 ## Tools
 

@@ -45,3 +45,10 @@ Use Fennel instead of Lua to configure/script your software:
 * add support for **multiple versions of Fennel** to the web repl on fennel-lang.org
 * Use Fennel to configure and extend the [vis](https://github.com/martanne/vis) text editor.
 * Use Fennel to [script](https://manual.ardour.org/scripting/) the ardour digital audio workstation over a repl.
+
+## Support / more resources
+
+- On Lua:
+  - [Lua mailing list](http://www.lua.org/lua-l.html) - for questions about the Lua language itself or specific Lua modules (most module authors hang out there!)
+  - [Lua documentation](http://www.lua.org/docs.html) - documentation on the Lua language, including the reference manual
+  - [Lua forum](https://luaforum.com) - a beginner friendly Lua community

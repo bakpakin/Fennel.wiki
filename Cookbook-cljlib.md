@@ -106,5 +106,4 @@ Several tables can also be passed:
 ;; => [0 7 3]
 ```
 
-There's also `reduce`, `reduce-kv`, `seq`, `range`, `eq?`, and other functions available, and the amount will grow over time.
-More or less complete list of functions and macros, with descriptions is available at [project's README file](https://gitlab.com/andreyorst/fennel-cljlib/-/blob/master/README.org).
+There's also `reduce`, `reduce-kv`, `seq`, `range`, `eq`, and other functions available, and complete list of functions and macros, with descriptions can be viewed at [project's documentation](https://gitlab.com/andreyorst/fennel-cljlib/-/blob/master/doc/).

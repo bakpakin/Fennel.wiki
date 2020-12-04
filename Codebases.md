@@ -59,3 +59,4 @@ if you want to edit your game outside the TIC-80 editor.
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
 * [toAPK](https://gitlab.com/Durrendal/toAPK.git) Alpine APKBUILD Conversion Tool
 * [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
+* [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Convert docstrings into markdown files.

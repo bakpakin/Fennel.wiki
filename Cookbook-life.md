@@ -1,6 +1,9 @@
 This uses the [TIC-80](https://tic.computer) platform to implement
 Conway's Game of Life, a famous cellular automata.
 
+Left click to set a cell; right click to advance a frame.
+
+
 ```clj
 ;; author: technomancy
 ;; script: fennel
@@ -35,9 +38,9 @@ Conway's Game of Life, a famous cellular automata.
 
 (fn _G.TIC []
   (when (not pause) (update))
-  (when (btnp 4) (set pause (not pause)))
   (match (mouse)
-    (mx my true) (put (/ mx size) (/ my size) true))
+    (mx my true) (put (/ mx size) (/ my size) true)
+    (_ _ _ _ true) (set pause (not pause)))
   (for [y 0 (/ 136 size)]
     (for [x 0 (/ 240 size)]
       (rect (* x size) (* y size) size size

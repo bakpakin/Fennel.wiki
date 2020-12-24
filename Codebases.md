@@ -54,6 +54,7 @@ if you want to edit your game outside the TIC-80 editor.
 * [wg](https://git.m455.casa/m455/wg) A static website generator
 * [ffs](https://git.m455.casa/m455/ffs) A file system library that doesn't require LuaRocks
 * [iter](https://github.com/leo60228/fennel-iter) A tiny (~50LoC) library for working with `ipairs`-style iterators
+* [fennel-todo](https://github.com/mrtnpwn/fennel-todo) A Todo app written in Fennel using Fengari and Mithril
 
 ## Tools
 

@@ -37,7 +37,7 @@ These tools support Fennel right out of the box:
 Use Fennel instead of Lua to configure/script your software:
 
 * [awesome-wm](https://gist.github.com/christoph-frick/d3949076ffc8d23e9350d3ea3b6e00cb) (How to use Fennel to configure the window manager [awesome](https://awesomewm.org/))
-* [OpenResty](https://github.com/christoph-frick/openresty-fennel-rest-api) (Example project for building a JSON REST API with Fennel on [OpenResty](https://openresty.org/en/))
+* [OpenResty REST API](https://github.com/christoph-frick/openresty-fennel-rest-api) (Example project for building a JSON REST API with Fennel on [OpenResty](https://openresty.org/en/))
 
 
 ## Project ideas

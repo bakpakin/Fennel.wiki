@@ -6,6 +6,7 @@ Fennel is currently packaged & maintained on the following distributions
 * [Arch Linux](https://aur.archlinux.org/packages/fennel/) (Maintainer: Katie Wolfe <wolfe@katie.host>)
 * [Fedora](https://fedora.pkgs.org/rawhide/fedora-x86_64/fennel-0.6.0-1.fc34.noarch.rpm.html) (Maintainer: Michel Salim)
 * [Guix](https://guix.gnu.org/en/packages/fennel-0.7.0/) (Maintainer: Paul A. Patience)
+* [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 
 (If you're aware of other distributions, please add them herein!)
 

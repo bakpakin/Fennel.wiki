@@ -3,6 +3,7 @@ Conway's Game of Life, a famous cellular automata.
 
 Left click to set a cell; right click to advance a frame.
 
+See it [running](https://tic80.com/play?cart=656).
 
 ```clj
 ;; author: technomancy
@@ -17,7 +18,7 @@ Left click to set a cell; right click to advance a frame.
   (for [x 0 (/ 240 size)]
     (tset (. cells y) x false)))
 
-(fn put [x y c] (tset (. cells (math.floor y)) (math.floor x) c))
+(fn put [x y c] (tset (. cells y) x c))
 (fn get [x y] (= 4 (pix (* x size) (* y size))))
 
 (local neighborhood [[-1 -1] [-1 0] [-1 1] [0 -1] [0 1] [1 -1] [1 0] [1 1]])
@@ -39,10 +40,14 @@ Left click to set a cell; right click to advance a frame.
 (fn _G.TIC []
   (when (not pause) (update))
   (match (mouse)
-    (mx my true) (put (/ mx size) (/ my size) true)
+    (mx my true) (put (// mx size) (// my size) true)
     (_ _ _ _ true) (set pause (not pause)))
   (for [y 0 (/ 136 size)]
     (for [x 0 (/ 240 size)]
       (rect (* x size) (* y size) size size
             (if (. (. cells y) x) 4 0)))))
+
+;; <PALETTE>
+;; 000:4c3434000000000000000000ced2ba
+;; </PALETTE>
 ```

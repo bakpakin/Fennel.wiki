@@ -41,7 +41,7 @@ if you want to edit your game outside the TIC-80 editor.
 
 ## Other
 
-* [P'engbot](https://git.sr.ht/~technomancy/pengbot) An IRC and Fediverse bot, active in `#fennel` on freenode
+* [P'engbot](https://git.sr.ht/~technomancy/pengbot) An IRC and Fediverse bot, active in `#fennel` on libera
 * [Polywell](https://git.sr.ht/~technomancy/polywell) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
 * [Shevek](https://git.sr.ht/~technomancy/shevek) An [nREPL](https://nrepl.org/nrepl/beyond_clojure.html) client
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.

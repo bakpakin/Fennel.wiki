@@ -17,6 +17,10 @@ This feature was previously discussed as "reader macros" but since
 Fennel does not use the term "reader" the way other lisps do, the term
 "parser macros" seems like a better fit.
 
+This is a rough proposal in brainstorming stages; there is no concrete
+plan to implement it. An alternative proposal is [require field
+notation](RequireField).
+
 There are three main questions to decide:
 
 ## Activation

@@ -1,6 +1,7 @@
 # Packaged For:
 
-Fennel is currently packaged & maintained on the following distributions
+Fennel is currently packaged & maintained on the following systems:
+(If you're aware of others, please add them herein!)
 
 * [Alpine Linux](https://pkgs.alpinelinux.org/package/edge/community/x86/fennel) (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
 * [Arch Linux](https://aur.archlinux.org/packages/fennel/) (Maintainer: Katie Wolfe <wolfe@katie.host>)
@@ -8,8 +9,17 @@ Fennel is currently packaged & maintained on the following distributions
 * [FreeBSD](https://www.freshports.org/lang/fennel) (Maintainer: Joe Mingrone <jrm@FreeBSD.org)
 * [Guix](https://guix.gnu.org/en/packages/fennel-0.7.0/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
+* [Luarocks](https://luarocks.org/modules/technomancy/fennel) (Maintainer: Phil Hagelberg)
 
-(If you're aware of other distributions, please add them herein!)
+Luarocks is somewhat special in that it be used on many different operating
+systems. Once you've installed Luarocks, you can install Fennel by:
+
+ 1. Ensuring the `~/.luarocks/bin` directory is added to your shell's `$PATH`.
+ 2. Running `luarocks --local install fennel` to install for your user.
+ 3. Running `fennel --help` to confirm the installation succeeded.
+
+See the [LuaRocks path docs](https://github.com/luarocks/luarocks/wiki/path)
+for more information.
 
 # For Packagers:
 

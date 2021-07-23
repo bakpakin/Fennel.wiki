@@ -45,20 +45,27 @@ if you want to edit your game outside the TIC-80 editor.
 * [Polywell](https://git.sr.ht/~technomancy/polywell) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
 * [Shevek](https://git.sr.ht/~technomancy/shevek) An [nREPL](https://nrepl.org/nrepl/beyond_clojure.html) client
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
-* [anise](https://github.com/bb010g/anise) utility library
 * [Takver](https://git.sr.ht/~technomancy/takver) Fennel program REPL for microcontrollers
 * [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 * [Spacehammer](https://github.com/agzam/spacehammer) a [Hammerspoon](https://www.hammerspoon.org) config inspired by [Spacemacs](https://www.spacemacs.org)
 * [Antifennel](https://git.sr.ht/~technomancy/antifennel) Compile Lua to Fennel
 * [fa](https://git.m455.casa/m455/fa) A command-line agenda
 * [wg](https://git.m455.casa/m455/wg) A static website generator
+* [fennel-todo](https://github.com/mrtnpwn/fennel-todo) A Todo app written in Fennel using Fengari and Mithril
+
+## Libraries
+
+* [anise](https://github.com/bb010g/anise) utility library
 * [ffs](https://git.m455.casa/m455/ffs) A file system library that doesn't require LuaRocks
 * [iter](https://github.com/leo60228/fennel-iter) A tiny (~50LoC) library for working with `ipairs`-style iterators
-* [fennel-todo](https://github.com/mrtnpwn/fennel-todo) A Todo app written in Fennel using Fengari and Mithril
+* [conditions.fnl](https://gitlab.com/andreyorst/conditions.fnl) Implementation of a subset of Common Lisp's condition system
+* [test.fnl](https://gitlab.com/andreyorst/test.fnl) Unit testing library
+* [itable](https://gitlab.com/andreyorst/itable) Immutable table manipulation library
+* [cljlib.fnl](https://gitlab.com/andreyorst/cljlib.fnl) Functions and macros from [clojure.core](https://clojure.github.io/clojure/clojure.core-api.html) namespace
 
 ## Tools
 
-* [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
+* [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) Formatter
 * [toAPK](https://gitlab.com/Durrendal/toAPK.git) Alpine APKBUILD Conversion Tool
 * [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
 * [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Convert docstrings into markdown files.

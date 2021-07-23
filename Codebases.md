@@ -58,10 +58,10 @@ if you want to edit your game outside the TIC-80 editor.
 * [anise](https://github.com/bb010g/anise) utility library
 * [ffs](https://git.m455.casa/m455/ffs) A file system library that doesn't require LuaRocks
 * [iter](https://github.com/leo60228/fennel-iter) A tiny (~50LoC) library for working with `ipairs`-style iterators
-* [conditions.fnl](https://gitlab.com/andreyorst/conditions.fnl) Implementation of a subset of Common Lisp's condition system
-* [test.fnl](https://gitlab.com/andreyorst/test.fnl) Unit testing library
+* [fennel-conditions](https://gitlab.com/andreyorst/fennel-conditions) Implementation of a subset of Common Lisp's condition system
+* [fennel-test](https://gitlab.com/andreyorst/fennel-test) Unit testing library
 * [itable](https://gitlab.com/andreyorst/itable) Immutable table manipulation library
-* [cljlib.fnl](https://gitlab.com/andreyorst/cljlib.fnl) Functions and macros from [clojure.core](https://clojure.github.io/clojure/clojure.core-api.html) namespace
+* [fennel-cljlib](https://gitlab.com/andreyorst/fennel-cljlib) Functions and macros from [clojure.core](https://clojure.github.io/clojure/clojure.core-api.html) namespace
 
 ## Tools
 

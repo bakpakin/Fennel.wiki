@@ -33,6 +33,7 @@ These tools support Fennel right out of the box:
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
 * [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Documentation validation and generation tool
 * [Linguist](https://github.com/github/linguist) syntax highlighting and language breakdown graphs library, used by Github
+* [tree-sitter-fennel](https://github.com/travonted/tree-sitter-fennel) Fennel grammar for [Tree-sitter](https://tree-sitter.github.io/tree-sitter/), which in turns allows editors that use it (Neovim for example) to have syntax highlighting for Fennel
 
 ## Scripting via embedded Fennel
 

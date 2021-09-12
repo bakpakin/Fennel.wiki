@@ -36,3 +36,24 @@ generating HTML from tables.
                             (html element allow-no-escape?)) " ")
             "</" tag-name ">"))))
 ```
+
+Some example usage:
+
+```fennel
+(local html (require :html))
+
+(local out [:html {:lang "en"}
+            [:head {}
+             [:meta {:charset "UTF-8"}]
+             [:link {:rel "stylesheet" :href "/fennel.css"}]
+             [:link {:rel "stylesheet"
+                     :href "https://code.cdn.mozilla.net/fonts/fira.css"}]
+             [:title {} "the Fennel programming language survey"]]
+            [:body {}
+             [:h1 {} "The Fennel Survey"]
+             [:hr {}]
+             [:p {} "The survey is closed now; thanks for participating!"
+              "You can see" [:a {:href "2021"} "the results"] "now."]]])
+
+(print (html out))
+```

@@ -9,13 +9,13 @@ written to stdout. That's all there is to it; no complex configuration
 or daemons required.
 
 The [fennel-lang.org
-codebase](https://git.sr.ht/~technomancy/fennel-lang.org) uses a
-makefile to generate [static HTML](Cookbook-html) at build time and
-then uses CGI scripts to save off data like survey responses or
-conference signups. This data is then [pulled
-back](https://git.sr.ht/~technomancy/fennel-lang.org/tree/main/item/survey/Makefile)
-to a development laptop using `rsync` and then the summary HTML is
-regenerated and uploaded back to the site with another `rsync`.
+codebase](https://git.sr.ht/~technomancy/fennel-lang.org) uses [a
+makefile](https://git.sr.ht/~technomancy/fennel-lang.org/tree/main/item/survey/Makefile)
+to generate [static HTML](Cookbook-html) at build time and then uses
+CGI scripts to save off data like survey responses or conference
+signups. This data is then pulled back to a development laptop using
+`rsync` and then the summary HTML is regenerated and uploaded back to
+the site with another `rsync`.
 
 This is much less dynamic than most web applications, but it's very
 simple and nearly foolproof. If you don't need anything fancier, maybe

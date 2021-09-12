@@ -11,6 +11,7 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 * [HTTP Request](Cookbook-http)
 * [HTML Generation](Cookbook-html)
+* [CGI](Cookbook-CGI)
 * TODO: other HTTP clients, openresty stuff?
 
 ## Libraries

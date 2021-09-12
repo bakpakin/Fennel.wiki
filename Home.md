@@ -29,6 +29,7 @@ These tools support Fennel right out of the box:
 * [cloc](https://github.com/AlDanial/cloc/issues/338) (count lines of code)
 * [Jeejah](https://gitlab.com/technomancy/jeejah) An nREPL server for Fennel and Lua
 * [pygments](https://bitbucket.org/birkenfeld/pygments-main/pull-requests/783) (syntax highlighting)
+* [chroma](https://github.com/alecthomas/chroma/pull/530) (syntax highlighting)
 * [TIC-80](https://github.com/nesbox/TIC-80/pull/597) (fantasy retro game console)
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) (formatter)
 * [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Documentation validation and generation tool

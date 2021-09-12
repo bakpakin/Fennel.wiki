@@ -10,6 +10,7 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 ## Web
 
 * [HTTP Request](Cookbook-http)
+* [HTML Generation](Cookbook-html)
 * TODO: other HTTP clients, openresty stuff?
 
 ## Libraries

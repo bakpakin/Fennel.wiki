@@ -21,6 +21,7 @@ Fennel does not work on these due to bugs in the Lua implementations:
 * [luaj](https://github.com/luaj/luaj/issues/6) (Java virtual machine)
 * [rembulan](https://github.com/mjanicek/rembulan/issues/17) (Java virtual machine)
 * [moonsharp](https://github.com/moonsharp-devs/moonsharp/issues/285) (.NET runtime)
+* [gopher-lua](https://github.com/yuin/gopher-lua/)
 
 ## Tools
 

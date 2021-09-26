@@ -14,12 +14,16 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 * [CGI](Cookbook-CGI)
 * TODO: other HTTP clients, openresty stuff?
 
+## Applications
+
+* [Lite](Cookbook-Lite) (text editor)
+
 ## Libraries
 
-* [[lume|Cookbook-lume]] - general-purpose utility library
+* [lume](Cookbook-lume) - general-purpose utility library
+* [Cljlib](Cookbook-cljlib) - library that implements Clojure core functions
 * TODO: luafun, lunatest, and others
 * TODO: database access?
-* [[Cljlib|Cookbook-cljlib]] - library that implements Clojure core functions
 
 ## Parsing
 

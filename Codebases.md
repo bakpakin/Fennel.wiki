@@ -49,14 +49,14 @@ if you want to edit your game outside the TIC-80 editor.
 * [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 * [Spacehammer](https://github.com/agzam/spacehammer) a [Hammerspoon](https://www.hammerspoon.org) config inspired by [Spacemacs](https://www.spacemacs.org)
 * [Antifennel](https://git.sr.ht/~technomancy/antifennel) Compile Lua to Fennel
-* [fa](https://git.m455.casa/m455/fa) A command-line agenda
-* [wg](https://git.m455.casa/m455/wg) A static website generator
+* [fa](https://git.m455.casa/fa) A command-line agenda
+* [wg](https://git.m455.casa/wg) A static website generator
 * [fennel-todo](https://github.com/mrtnpwn/fennel-todo) A Todo app written in Fennel using Fengari and Mithril
 
 ## Libraries
 
 * [anise](https://github.com/bb010g/anise) utility library
-* [ffs](https://git.m455.casa/m455/ffs) A file system library that doesn't require LuaRocks
+* [ffs](https://git.m455.casa/ffs) A file system library that doesn't require LuaRocks
 * [iter](https://github.com/leo60228/fennel-iter) A tiny (~50LoC) library for working with `ipairs`-style iterators
 * [fennel-conditions](https://gitlab.com/andreyorst/fennel-conditions) Implementation of a subset of Common Lisp's condition system
 * [fennel-test](https://gitlab.com/andreyorst/fennel-test) Unit testing library

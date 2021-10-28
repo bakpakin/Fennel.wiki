@@ -62,6 +62,7 @@ if you want to edit your game outside the TIC-80 editor.
 * [fennel-test](https://gitlab.com/andreyorst/fennel-test) Unit testing library
 * [itable](https://gitlab.com/andreyorst/itable) Immutable table manipulation library
 * [fennel-cljlib](https://gitlab.com/andreyorst/fennel-cljlib) Functions and macros from [clojure.core](https://clojure.github.io/clojure/clojure.core-api.html) namespace
+* [lazy-seq](https://github.com/andreyorst/lazy-seq) Sequence manipulation library with Clojure-like lazy sequences.
 
 ## Tools
 

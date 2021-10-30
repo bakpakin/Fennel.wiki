@@ -51,7 +51,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 
 ## Other Games
 
-* [wktotf](https://github.com/vaartis/someone/tree/wtktotf/resources/mods/wtktotf)
+* [WtKTotF](https://github.com/vaartis/someone/tree/wtktotf/resources/mods/wtktotf)
 * [HoneyLisp](https://bitbucket.org/SpindleyQ/honeylisp/src/main/) A live-programming game development environment for Apple ][
 
 ## Other

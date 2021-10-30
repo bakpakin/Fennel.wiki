@@ -4,6 +4,10 @@ Here's a list of Fennel codebases you might be interested in:
 
 Most Fennel games use [LÖVE](https://love2d.org), a powerful 2D game framework.
 
+Note that most of these games were created during the constraints of
+various game jams, and thus often are thrown together quickly without
+much concern for long-term readability.
+
 * [EXO_encounter 667](https://gitlab.com/technomancy/exo-encounter-667)
 * [Always Kill your Heroes](https://gitlab.com/alexjgriffith/always-kill-your-heroes)
 * [Fallen](https://gitlab.com/alexjgriffith/fallen)
@@ -20,12 +24,16 @@ Most Fennel games use [LÖVE](https://love2d.org), a powerful 2D game framework.
 * [Tremendous Quest IV](https://git.sr.ht/~technomancy/tremendous-quest-iv)
 * [Down Sheep](https://alexjgriffith.itch.io/downsheep)
 * [Yahtzee Adventure](https://cereale.itch.io/yahtzee-adventure)
+* [Space Dwarf](https://gitlab.com/alexjgriffith/space-dwarf)
+* [Soko](https://git.ed1.club/equa/soko.git/)
+* [Axion Scion](https://gitlab.com/alexjgriffith/axion-scion)
+* [Rocket Kiwi 2](https://hg.sr.ht/~icefox/algj2021/)
 
 See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
 
 ## TIC-80 Games
 
-[TIC-80](https://tic80.com) offers a 1980s environment to craft retro games.
+[TIC-80](https://tic80.com) offers a 1980s-feeling environment to craft retro games.
 
 * [Amethyst Waters](https://stefandevai.itch.io/amethyst-waters)
 * [This is my Mech](https://gitlab.com/emmabukacek/this-is-my-mech)
@@ -33,11 +41,18 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [Spilljackers](https://technomancy.itch.io/spilljackers)
 * [xenoamob](https://ergodicbreak.itch.io/xenoamob)
 * [Conway's Game of Life](https://tic.computer/play?cart=656)
+* [Liquid Runner II](https://github.com/BreonKnight/Liquid-Runner-II)
+* [Butterfly Effect](https://git.sr.ht/~awl/games/tree/trunk/item/butterfly-effect.fnl)
+* [Mecha Flight](https://cardinal-studio.itch.io/mecha-flight)
+* [Spirited](https://github.com/dawranliou/spirited/)
+* [Bloip Bloip](https://codeberg.org/technomancy/bloip-bloip)
+* [Alchemy](https://github.com/peterhil/alchemy)
 * [Minicast](https://technomancy.us/193) (43-line raycasting demo)
 
-See the
-[TIC-80 Fennel project skeleton](https://github.com/stefandevai/fennel-tic80-game)
-if you want to edit your game outside the TIC-80 editor.
+## Other Games
+
+* [wktotf](https://github.com/vaartis/someone/tree/wtktotf/resources/mods/wtktotf)
+* [HoneyLisp](https://bitbucket.org/SpindleyQ/honeylisp/src/main/) A live-programming game development environment for Apple ][
 
 ## Other
 

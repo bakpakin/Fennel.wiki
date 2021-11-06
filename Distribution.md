@@ -36,36 +36,44 @@ includes any files required directly. It will not include transitive
 requires from Lua, so you may need to directly require some of those
 modules which you wouldn't otherwise need.
 
-If you do have dependencies on C code, it gets trickier. Depending on who
-you're distributing to, you can recommend in your documentation (or in
-a load error message) that your users install the libraries using
-`apt`, `luarocks`, etc, and distribute your file as per above. Or you
-can compile a binary.
-
 ## Binary executable
 
 If you want to distribute something that works on systems that don't
 already have Lua, you can compile a binary that includes Lua along
 with your program. You will have to compile a separate binary for every
 OS+architecture you want to support, but this can be completely
-standalone. You will need a compiled `liblua.a` archive as well as the
-development headers for Lua.
+standalone.
 
-    $ fennel --compile-binary myprogram.fnl myprogram \
-        /usr/lib/x86_64-linux-gnu/liblua5.3.a /usr/include/lua5.3
+You can include a Makefile rule which fetches and compiles the version
+of Lua you want to use, and cross-compiles it by setting `CC`:
 
-These are the paths you would use for Lua 5.3 on a Debian-based system.
+```
+LUA_VERSION=5.4.2
+LUA_DIR=lua-$(LUA_VERSION)
+$(LUA_DIR): ; curl http://www.lua.org/ftp/lua-$(LUA_VERSION).tar.gz | tar xzf /dev/stdin
+$(LUA_DIR)/src/liblua.a: $(LUA_DIR) ; make -C $^
 
-Installing `gcc-mingw-w64-i686` package and exporting `CC=i686-w64-mingw32-gcc`
-allows you to cross-compile Windows binaries from a Debian-based system,
-but you will need to check out Lua from source and build `liblua.a`
-for windows using `i686-w64-mingw32-gcc` first:
+myprogram: myprogram.fnl $(LUA_DIR)/src/liblua.a
+	./fennel --compile-binary $< $@ lua-$(LUA_VERSION)/src/liblua.a $(LUA_DIR)/src
 
-    $ curl https://www.lua.org/ftp/lua-5.3.5.tar.gz | tar xz
-    $ make -C lua-5.3.5 mingw CC=i686-w64-mingw32-gcc # creates lua-5.3.5/src/liblua.a
+myprogram.exe: myprogram.fnl $(LUA_DIR)/src/liblua-mingw.a
+	CC=i686-w64-mingw32-gcc ./fennel --compile-binary $< myprogram \
+		$(LUA_DIR)/src/liblua-mingw.a $(LUA_DIR)/src
 
-The --compile-binary method can also be used to distribute standalone
-programs that use C libraries; see the [Cookbook HTTP](Cookbook-http)
+$(LUA_DIR)/src/liblua-mingw.a: $(LUA_DIR)
+	$(MAKE) -C $(LUA_DIR)/src CC=i686-w64-mingw32-gcc \
+		"AR=i686-w64-mingw32-gcc -shared -o" \
+		"RANLIB=i686-w64-mingw32-strip --strip-unneeded" clean liblua.a
+	mv $(LUA_DIR)/src/liblua.a $@
+```
+
+On a Debian-based system, the `gcc-mingw-w64-i686` package must be
+installed to cross-compile Windows binaries; other OSes may provide it
+under a different name.
+
+The `--compile-binary` method can also be used to distribute standalone
+programs that use C libraries, but it's more complicated and doesn't
+always work with all libraries; see the [Cookbook HTTP](Cookbook-http)
 page for details.
 
 ## LÖVE (love2d)

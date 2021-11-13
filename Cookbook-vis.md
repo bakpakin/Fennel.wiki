@@ -1,4 +1,4 @@
-The [vis editor](https://git.sr.ht/~martanne/vis) can be configured with fennel.
+The [vis](https://git.sr.ht/~martanne/vis) editor can be configured with fennel.
 
 Add this to your `~/.config/vis/visrc.lua`
 

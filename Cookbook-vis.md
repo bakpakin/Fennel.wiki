@@ -11,7 +11,7 @@ table.insert(package.loaders or package.searchers, fennel.searcher)
 local config = require("config")
 ```
 
-Create an example config called `~/.configure/vis/config.fnl`
+Create an example config called `~/.config/vis/config.fnl`
 
 ```
 (vis.events.subscribe vis.events.WIN_OPEN

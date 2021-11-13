@@ -22,7 +22,10 @@ Create an example config called `~/.config/vis/config.fnl`
                         (vis:command "set expandtab on")
                         (vis:command "set ignorecase on")))
 
-(vis:map vis.modes.NORMAL ";;" :<vis-window-next>)
+(fn nmap [k b]
+  (vis:map vis.modes.NORMAL k b))
+
+(nmap ";;" :<vis-window-next>)
 ```
 
 Make sure that the path to [fennel.lua](https://github.com/bakpakin/Fennel/blob/main/bootstrap/fennel.lua) is `~/.config/vis/fennel.lua`

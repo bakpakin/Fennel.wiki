@@ -71,24 +71,6 @@ The following files should be accounted for in the Fennel package:
 * `fennel`: the executable
 * `fennel.1`: the man page
 * `fennel.lua`: the compiler, as a Lua library
-* `fennelview.lua`: the pretty printer, as a Lua library
 
-The following package function is from the Alpine APKBUILD for Fennel, and installs fennelview,  & fennel.lua into /usr/share/lua/lua5.3. fennel.1 is installed to /usr/share/man/man1/fennel.1, and the fennel binary is installed to /usr/bin/fennel.
-
-If installing the fennel script instead of the fennel binary, simply swap fennel-bin for fennel in the install call.
-
-```
-package() {
-        install -Dm644 "fennelview.lua" \
-                        -t "$pkgdir/usr/share/lua/$_lua_version/"
-
-        install -Dm644 "fennel.lua" \
-                        -t "$pkgdir/usr/share/lua/$_lua_version/"
-
-        install -Dm644 "fennel.1" \
-                        -t "$pkgdir/usr/share/man/man1/fennel.1"
-
-        install -Dm755 "fennel-bin" \
-                        "$pkgdir/usr/bin/fennel"
-}
-```
+You can run `sudo make install` to handle installing these three,
+though you might want to override `DESTDIR` or `PREFIX`.

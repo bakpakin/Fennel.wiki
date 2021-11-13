@@ -1,6 +1,6 @@
 The [vis editor](https://git.sr.ht/~martanne/vis) can be configured with fennel.
 
-Add this to your `~/.configure/vis/visrc.lua`
+Add this to your `~/.config/vis/visrc.lua`
 
 ```
 require('vis')

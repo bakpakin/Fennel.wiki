@@ -67,6 +67,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fa](https://git.m455.casa/fa) A command-line agenda
 * [wg](https://git.m455.casa/wg) A static website generator
 * [fennel-todo](https://github.com/mrtnpwn/fennel-todo) A Todo app written in Fennel using Fengari and Mithril
+* [apiales](https://github.com/oatberry/apiales) An unserious compiler for a C-ish language to a RISCV-ish architecture.
 
 ## Libraries
 

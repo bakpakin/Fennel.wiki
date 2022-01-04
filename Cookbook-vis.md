@@ -2,18 +2,15 @@ The [vis](https://git.sr.ht/~martanne/vis) editor can be configured with fennel.
 
 Add the following to your `~/.config/vis/visrc.lua`
 
-```
+```lua
 require('vis')
-
 local fennel = require("fennel")
-table.insert(package.loaders or package.searchers, fennel.searcher)
-
-local config = require("config")
+local config = fennel.dofile("/home/user/.config/vis/config.fnl")
 ```
 
 Create an example config called `~/.config/vis/config.fnl`
 
-```
+```fennel
 (vis.events.subscribe vis.events.WIN_OPEN
                       (fn [win]
                         (vis:command "set number on")

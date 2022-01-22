@@ -48,6 +48,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [Bloip Bloip](https://codeberg.org/technomancy/bloip-bloip)
 * [Alchemy](https://github.com/peterhil/alchemy)
 * [Minicast](https://technomancy.us/193) (43-line raycasting demo)
+* [Accounting with Emma](https://github.com/danjacka/accounting-with-emma)
 
 ## Other Games
 

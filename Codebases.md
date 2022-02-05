@@ -70,6 +70,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fennel-todo](https://github.com/mrtnpwn/fennel-todo) A Todo app written in Fennel using Fengari and Mithril
 * [apiales](https://github.com/oatberry/apiales) An unserious compiler for a C-ish language to a RISCV-ish architecture.
 * [Taverner](https://git.sr.ht/~technomancy/taverner) An IRC server
+* [Just Browsing](https://github.com/telent/just) a rudimentary web browser (simple wrapper around [WebkitGTK](https://webkitgtk.org/), using [LGI](https://github.com/pavouk/lgi/))
 
 ## Libraries
 

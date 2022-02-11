@@ -10,6 +10,7 @@ Fennel is currently packaged & maintained on the following systems:
 * [Guix](https://guix.gnu.org/en/packages/fennel-0.7.0/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 * [Luarocks](https://luarocks.org/modules/technomancy/fennel) (Maintainer: Phil Hagelberg)
+* [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)
 
 Luarocks is somewhat special in that it be used on many different operating
 systems. Once you've installed Luarocks, you can install Fennel by:

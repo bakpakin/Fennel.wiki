@@ -8,7 +8,7 @@ reloading while you edit the program, documentation lookups, and
 jumping to source definitions.
 
 If your favorite editor isn't listed here, that's OK; stick with what
-you're most comfortable. You can usually get decent results by telling
+you're most comfortable with.  You can usually get decent results by telling
 your editor to treat Fennel files as if they were Clojure or Scheme
 files.
 
@@ -20,6 +20,7 @@ These are all 3rd-party projects; mentions here are not endorsements.
 * [Vis](https://github.com/martanne/vis)
 * [Textadept](https://github.com/orbitalquark/textadept)
 * [ZeroBrane Studio](https://studio.zerobrane.com/)
+* [Kakoune](http://kakoune.org/)
 
 ## External support
 
@@ -33,3 +34,4 @@ These are all 3rd-party projects; mentions here are not endorsements.
 ## Extending editors with Fennel
 
 * [NeoVim: hotpot](https://github.com/rktjmp/hotpot.nvim)
+* [Kakoune: luar](https://github.com/gustavo-hms/luar)

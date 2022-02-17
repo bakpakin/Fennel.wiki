@@ -1,0 +1,32 @@
+You can write Fennel code in any editor, but some editors make it more
+comfortable than others. Most people find support for syntax
+highlighting, automatic indentation, and delimiter matching
+convenient, as working without these features can feel tedious.
+
+Other editors support advanced features like an integrated REPL, live
+reloading while you edit the program, documentation lookups, and
+jumping to source definitions.
+
+If your favorite editor isn't listed here, that's OK; stick with what
+you're most comfortable. You can usually get decent results by telling
+your editor to treat Fennel files as if they were Clojure or Scheme
+files.
+
+## Built-in support
+
+* [TIC-80](https://tic80.com)
+* [Vis](https://github.com/martanne/vis)
+* [Textadept](https://github.com/orbitalquark/textadept)
+* [ZeroBrane Studio](https://studio.zerobrane.com/)
+
+## External support
+
+* [Emacs: fennel-mode](https://gitlab.com/technomancy/fennel-mode/) (basically all the features)
+* [Vim: fennel.vim](https://github.com/bakpakin/fennel.vim) (colors and indentation)
+* [NeoVim: conjure](https://conjure.fun/) (repl support, supplements fennel.vim)
+* [Visual Studio Code: vsc-fennel](https://github.com/kongeor/vsc-fennel) (colors only)
+* [Howl: lisp-parkour](https://repo.or.cz/lisp-parkour) (navigation, indentation, basic repl)
+
+## Extending editors with Fennel
+
+* [NeoVim: hotpot](https://github.com/rktjmp/hotpot.nvim)

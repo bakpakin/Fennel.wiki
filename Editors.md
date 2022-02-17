@@ -12,6 +12,8 @@ you're most comfortable. You can usually get decent results by telling
 your editor to treat Fennel files as if they were Clojure or Scheme
 files.
 
+These are all 3rd-party projects; mentions here are not endorsements.
+
 ## Built-in support
 
 * [TIC-80](https://tic80.com)
@@ -26,6 +28,7 @@ files.
 * [NeoVim: conjure](https://conjure.fun/) (repl support, supplements fennel.vim)
 * [Visual Studio Code: vsc-fennel](https://github.com/kongeor/vsc-fennel) (colors only)
 * [Howl: lisp-parkour](https://repo.or.cz/lisp-parkour) (navigation, indentation, basic repl)
+* [Lite: lite-plugins](https://github.com/rxi/lite-plugins) (colors only)
 
 ## Extending editors with Fennel
 

@@ -11,6 +11,7 @@ Fennel is currently packaged & maintained on the following systems:
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 * [Luarocks](https://luarocks.org/modules/technomancy/fennel) (Maintainer: Phil Hagelberg)
 * [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)
+* [Pacstall](https://github.com/pacstall/pacstall-programs/blob/master/packages/fennel/fennel.pacscript) (Maintainer: wizard-28 <<wiz28@protonmail.com>>) (works on Debian-based distros)
 
 Luarocks is somewhat special in that it be used on many different operating
 systems. Once you've installed Luarocks, you can install Fennel by:
@@ -21,6 +22,8 @@ systems. Once you've installed Luarocks, you can install Fennel by:
 
 See the [LuaRocks path docs](https://github.com/luarocks/luarocks/wiki/path)
 for more information.
+
+
 
 # For Packagers:
 

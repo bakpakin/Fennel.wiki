@@ -1,6 +1,10 @@
 Welcome to the Fennel wiki!
 
-See a list of [codebases](Codebases) written in Fennel.
+Lists of:
+
+* [Codebases](Codebases) written in Fennel
+* [Editor support](Editors) for Fennel
+* [Package managers](Packaging) that include Fennel
 
 ## Lua Runtimes
 
@@ -37,6 +41,7 @@ These tools support Fennel right out of the box:
 * [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Documentation validation and generation tool
 * [Linguist](https://github.com/github/linguist) syntax highlighting and language breakdown graphs library, used by Github
 * [tree-sitter-fennel](https://github.com/travonted/tree-sitter-fennel) Fennel grammar for [Tree-sitter](https://tree-sitter.github.io/tree-sitter/), which in turns allows editors that use it (Neovim for example) to have syntax highlighting for Fennel
+* [scintilla](https://scintilla.org) is a text editor component that contains [an LPeg grammar for Fennel](https://github.com/orbitalquark/scintillua/blob/default/lexers/fennel.lua)
 
 ## Scripting via embedded Fennel
 

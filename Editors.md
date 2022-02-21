@@ -19,7 +19,7 @@ These are all 3rd-party projects; mentions here are not endorsements.
 * [TIC-80](https://tic80.com)
 * [Vis](https://github.com/martanne/vis)
 * [Textadept](https://github.com/orbitalquark/textadept)
-* [ZeroBrane Studio](https://studio.zerobrane.com/)
+* [SciTE](https://scintilla.org/) and other editors using scintilla like [ZeroBrane Studio](https://studio.zerobrane.com/)
 * [Kakoune](http://kakoune.org/)
 
 ## External support

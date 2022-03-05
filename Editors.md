@@ -24,7 +24,7 @@ These are all 3rd-party projects; mentions here are not endorsements.
 
 ## External support
 
-* [Emacs: fennel-mode](https://gitlab.com/technomancy/fennel-mode/) (basically all the features)
+* [Emacs: fennel-mode](https://git.sr.ht/~technomancy/fennel-mode) (basically all the features)
 * [Vim: fennel.vim](https://github.com/jaawerth/fennel.vim) (colors and indentation) - maintained fork of [bakpakin/fennel.vim](https://github.com/bakpakin/fennel.vim)
 * [NeoVim: conjure](https://conjure.fun/) (repl support, supplements fennel.vim)
 * [Visual Studio Code: vsc-fennel](https://github.com/kongeor/vsc-fennel) (colors only)

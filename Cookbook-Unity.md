@@ -125,7 +125,6 @@ public class NLua : MonoBehaviour
     /// It sets a reference to this MonoBehaviour for easy access in lua/fnl
     /// it also overrides import to prevent loading .Net assemblies (optional, remove if needed)
     /// </summary>
-    /// <param name="preventImport"></param>
     void ConnectLuaToCLR(bool preventImport = true)
     {
         lua.LoadCLRPackage();

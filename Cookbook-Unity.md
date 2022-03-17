@@ -105,7 +105,8 @@ public class NLua : MonoBehaviour
     /// This is needed to ensure the fennel.lua library is stored in a path unity and lua can access easily.
     /// It also serves loading any .fnl scripts in the same directory.
     /// There are many ways to do this, this way lets you keep your lua/fnl scripts contained in the unity build, 
-    /// and work on multiple traget platforms with their conventions
+    /// and work on multiple traget platforms with their conventions.
+    /// Note that this does not handle updating your scripts once they are copied from unity to the `Application.persistentDataPath`
     /// </summary>
     void EnsureFilesExistInPath()
     {

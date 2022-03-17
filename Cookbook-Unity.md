@@ -130,7 +130,7 @@ public class NLua : MonoBehaviour
     {
         lua.LoadCLRPackage();
         lua["NLua"] = this;
-        lua.DoString("import = function () end");
+        if (preventImport) lua.DoString("import = function () end");
     }
 
     void SetupPathsAndScripts()

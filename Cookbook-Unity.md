@@ -154,7 +154,7 @@ public class NLua : MonoBehaviour
     void Example()
     {
         // Example fennel evaluation using overridden print to log in Unity
-        lua.DoString("fennel.eval(\"(print (scripts.print-and-add 1 2 3 4))\")");
+        lua.DoString("fennel.eval(\"(print (+ 1 2 3 4))\")");
 
         // Example fennel evaluation with numeric storage, and retrieval in unity
         lua.DoString("result = fennel.eval(\"(scripts.print-and-add :wow 9 9)\")");

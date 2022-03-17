@@ -124,13 +124,14 @@ public class NLua : MonoBehaviour
     /// <summary>
     /// This allows you to access .Net and Unity from within lua.
     /// It sets a reference to this MonoBehaviour for easy access in lua/fnl
-    /// You can optionally override import to prevent the equivalent of c# using statements
+    /// it also overrides import to prevent loading .Net assemblies (optional, remove if needed)
     /// </summary>
+    /// <param name="preventImport"></param>
     void ConnectLuaToCLR(bool preventImport = true)
     {
         lua.LoadCLRPackage();
         lua["NLua"] = this;
-        // TODO optional prevent import
+        lua.DoString("import = function () end");
     }
 
     void SetupPathsAndScripts()

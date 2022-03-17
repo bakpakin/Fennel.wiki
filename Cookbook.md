@@ -6,6 +6,7 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 * [Pong](Cookbook-pong) (love2d)
 * [Life](Cookbook-life) (tic-80)
+* [Unity](https://github.com/bakpakin/Fennel/wiki/Cookbook-Unity)
 
 ## Web
 

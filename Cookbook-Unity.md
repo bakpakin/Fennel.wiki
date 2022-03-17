@@ -1,0 +1,180 @@
+This cookbook will teach you how to setup [NLua](https://github.com/NLua/NLua) in Unity and get Fennel evaluating within your game
+
+### Prerequisites & NLua Installation
+To use NLua with unity it requires you install dlls for both KeraLua and NLua. Those repositories explain how to build them, but this will show getting them from NuGet one time as an ease of use.
+
+1) Download the `fennel.lua` library, as described in the setup docs: [Embedding the Fennel compiler in a Lua application](https://fennel-lang.org/setup#embedding-the-fennel-compiler-in-a-lua-application). Save it in your Unity Assets folder with a `.txt` extension (more on this later)
+2) Download [KeraLua](https://www.nuget.org/packages/KeraLua/) and [NLua](https://www.nuget.org/packages/NLua/) from NuGet (use the `Download package` link)
+3) change the file extensions from `.nupkg` to `.zip`
+4) create folders in your Unity project's Assets directory `Plugins/KeraLua` and `Plugins/NLua`
+5) extract the `netstandard2.0` contents of those zip files into the newly created unity folders. Your tree should look roughly like this (with KeraLua runtimes customized to your build targets)
+```
+Plugins
+├── KeraLua
+│   ├── LICENSE
+│   ├── LICENSE.meta
+│   ├── lib
+│   │   ├── netstandard2.0
+│   │   │   ├── KeraLua.dll
+│   │   │   ├── KeraLua.dll.meta
+│   │   │   ├── KeraLua.xml
+│   │   │   └── KeraLua.xml.meta
+│   │   └── netstandard2.0.meta
+│   ├── lib.meta
+│   ├── runtimes
+│   │   ├── linux-x64
+│   │   │   ├── native
+│   │   │   │   ├── liblua54.so
+│   │   │   │   └── liblua54.so.meta
+│   │   │   └── native.meta
+│   │   ├── linux-x64.meta
+│   │   ├── osx
+│   │   │   ├── native
+│   │   │   │   ├── liblua54.dylib
+│   │   │   │   └── liblua54.dylib.meta
+│   │   │   └── native.meta
+│   │   ├── osx.meta
+│   │   ├── win-x64
+│   │   │   ├── native
+│   │   │   │   ├── lua54.dll
+│   │   │   │   └── lua54.dll.meta
+│   │   │   └── native.meta
+│   │   ├── win-x64.meta
+│   │   ├── win-x86
+│   │   │   ├── native
+│   │   │   │   ├── lua54.dll
+│   │   │   │   └── lua54.dll.meta
+│   │   │   └── native.meta
+│   │   └── win-x86.meta
+│   └── runtimes.meta
+├── KeraLua.meta
+├── NLua
+│   ├── LICENSE
+│   ├── LICENSE.meta
+│   ├── lib
+│   │   ├── netstandard2.0
+│   │   │   ├── NLua.dll
+│   │   │   └── NLua.dll.meta
+│   │   └── netstandard2.0.meta
+│   └── lib.meta
+└── NLua.meta
+```
+6) Go through each KeraLua runtime liblua54 files in the Unity inspector and set the correct `Platform settings` for both editor and standalone based on the folder. Don't forget to apply
+
+### Unity MonoBehaviour Setup
+In this example we create a NLua GameObject in our scene with an accompanying MonoBehaviour. Notably the `Awake` function calls a series of functions to setup your lua instance to be able to eval fennel, as well as load fennel files defined in the inspector `fennelScripts` field. It requires you to set the fennel.lua.txt library to the `fennelLibrary` field in the inspector at a minimum.
+
+For the purposes of this example we have a single `scripts.fnl.txt` file set as a TextAsset in the `fennelScripts` field
+```fnl
+; Assets/fennel/scripts.fnl.txt
+(fn _G.print [...]
+    (each [_ x (ipairs [...])]
+        (NLua:Log (tostring x))
+    )
+)
+
+(fn print-and-add [a b c]
+  (print a)
+  (+ b c))
+
+{: print-and-add}
+```
+
+and the NLua MonoBehaviour:
+
+```c#
+using UnityEngine;
+using NLua;
+using System.IO;
+
+public class NLua : MonoBehaviour
+{
+    Lua lua = new Lua();
+    public TextAsset fennelLibrary;
+    public TextAsset[] fennelScripts;
+
+    private void Awake()
+    {
+        EnsureFilesExistInPath();
+        ConnectLuaToCLR();
+        SetupPathsAndScripts();
+        Example();
+    }
+
+    /// <summary>
+    /// This is needed to ensure the fennel.lua library is stored in a path unity and lua can access easily.
+    /// It also serves loading any .fnl scripts in the same directory.
+    /// There are many ways to do this, this way lets you keep your lua/fnl scripts contained in the unity build, 
+    /// and work on multiple traget platforms with their conventions
+    /// </summary>
+    void EnsureFilesExistInPath()
+    {
+        // fennel.lua Library
+        if (File.Exists(Application.persistentDataPath + "/" + fennelLibrary.name)) Log(Application.persistentDataPath + "/" + fennelLibrary.name + " exists");
+        else File.WriteAllText(Application.persistentDataPath + "/" + fennelLibrary.name, fennelLibrary.text);
+
+        // .fnl scripts
+        for (int i = 0; i < fennelScripts.Length; i++)
+        {
+            if (File.Exists(Application.persistentDataPath + "/" + fennelScripts[i].name)) Log(Application.persistentDataPath + "/" + fennelScripts[i].name + " exists");
+            else File.WriteAllText(Application.persistentDataPath + "/" + fennelScripts[i].name, fennelScripts[i].text);
+        }
+    }
+
+    /// <summary>
+    /// This allows you to access .Net and Unity from within lua.
+    /// It sets a reference to this MonoBehaviour for easy access in lua/fnl
+    /// You can optionally override import to prevent the equivalent of c# using statements
+    /// </summary>
+    void ConnectLuaToCLR(bool preventImport = true)
+    {
+        lua.LoadCLRPackage();
+        lua["NLua"] = this;
+        // TODO optional prevent import
+    }
+
+    void SetupPathsAndScripts()
+    {
+        // Append package.path with where we stored our .lua/.fnl files
+        lua.DoString("package.path = package.path .. \";" + Application.persistentDataPath + "/?/?.lua;" + Application.persistentDataPath + "/?.lua\"");
+
+        // Require fennel, fix path, and allow us to use require on .fnl files
+        lua.DoString("fennel = require(\"fennel\")");
+        lua.DoString("table.insert(package.loaders or package.searchers, fennel.searcher)");
+        lua.DoString("fennel.path = fennel.path .. \";" + Application.persistentDataPath + "/?/?.fnl;" + Application.persistentDataPath + "/?.fnl\"");
+
+        // Load fennel scripts through unity placed files
+        for (int i = 0; i < fennelScripts.Length; i++)
+        {
+            string name = fennelScripts[i].name.Replace(".fnl", "");
+            Log("Requiring fennel package:" + name);
+            lua.DoString(name + " = require(\"" + name + "\")");
+        }
+    }
+
+    void Example()
+    {
+        // Example fennel evaluation using overridden _G.print to log in Unity
+        lua.DoString("fennel.eval(\"(_G.print (scripts.print-and-add 1 2 3 4))\")");
+
+        // Example fennel evaluation with numeric storage, and retrieval in unity
+        lua.DoString("result = fennel.eval(\"(scripts.print-and-add :wow 9 9)\")");
+        double? result = (double?)lua["result"];
+        if (result.HasValue) Debug.Log("result " + result.Value);
+
+        // Example fennel evaluation with string storage, and retrieval in unity
+        lua.DoString("stringResult = fennel.eval(\":my-string\")");
+        string stringResult = (string)lua["stringResult"];
+        if (stringResult != string.Empty && stringResult != null) Debug.Log("stringResult " + stringResult);
+    }
+
+    public void Log(object log)
+    {
+        Debug.Log("Lua: " + log.ToString());
+    }
+}
+
+```
+
+### Better Unity integration (to drop the .txt extension)
+TODO

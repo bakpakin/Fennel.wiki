@@ -106,19 +106,17 @@ public class NLua : MonoBehaviour
     /// It also serves loading any .fnl scripts in the same directory.
     /// There are many ways to do this, this way lets you keep your lua/fnl scripts contained in the unity build, 
     /// and work on multiple traget platforms with their conventions.
-    /// Note that this does not handle updating your scripts once they are copied from unity to the `Application.persistentDataPath`
+    /// Note that this overwrites the scripts in Application.persistentDataPath every time, you may want to version and check that in production
     /// </summary>
     void EnsureFilesExistInPath()
     {
         // fennel.lua Library
-        if (File.Exists(Application.persistentDataPath + "/" + fennelLibrary.name)) Log(Application.persistentDataPath + "/" + fennelLibrary.name + " exists");
-        else File.WriteAllText(Application.persistentDataPath + "/" + fennelLibrary.name, fennelLibrary.text);
+        File.WriteAllText(Application.persistentDataPath + "/" + fennelLibrary.name, fennelLibrary.text);
 
         // .fnl scripts
         for (int i = 0; i < fennelScripts.Length; i++)
         {
-            if (File.Exists(Application.persistentDataPath + "/" + fennelScripts[i].name)) Log(Application.persistentDataPath + "/" + fennelScripts[i].name + " exists");
-            else File.WriteAllText(Application.persistentDataPath + "/" + fennelScripts[i].name, fennelScripts[i].text);
+            File.WriteAllText(Application.persistentDataPath + "/" + fennelScripts[i].name, fennelScripts[i].text);
         }
     }
 

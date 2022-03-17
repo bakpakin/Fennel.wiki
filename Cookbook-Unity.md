@@ -176,6 +176,8 @@ public class NLua : MonoBehaviour
 ### Better Unity integration (to drop the .txt extension)
 You can better integrate .fnl (and .lua) files in Unity by writing a custom [ScriptedImporter](https://docs.unity3d.com/Manual/ScriptedImporters.html). This allows us to drop the .txt extension, but still treat them as a `TextAsset` in Unity. In this example we assume a Texture2D asset in an `Editor/Resources/Icon` folder for a nice icon (it will still work without)
 
+Note: dropping the .txt extension requires changes to the MonoBehaviour so it saves the file extension of the Fennel and Lua files
+
 ```c#
 using System.IO;
 using UnityEngine;

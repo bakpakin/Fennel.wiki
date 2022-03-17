@@ -69,9 +69,7 @@ For the purposes of this example we have a single `scripts.fnl.txt` file set as 
 ; Assets/fennel/scripts.fnl.txt
 (fn _G.print [...]
     (each [_ x (ipairs [...])]
-        (NLua:Log (tostring x))
-    )
-)
+        (NLua:Log (tostring x))))
 
 (fn print-and-add [a b c]
   (print a)

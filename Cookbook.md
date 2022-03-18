@@ -4,37 +4,37 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 ## Games
 
-* [Pong](Cookbook/pong) (love2d)
-* [Life](Cookbook/life) (tic-80)
-* [Unity](Cookbook/Unity)
+* [Pong](pong) (love2d)
+* [Life](life) (tic-80)
+* [Unity](Unity)
 
 ## Web
 
-* [HTTP Request](Cookbook/http)
-* [HTML Generation](Cookbook/html)
-* [CGI](Cookbook/CGI)
+* [HTTP Request](http)
+* [HTML Generation](html)
+* [CGI](CGI)
 * TODO: other HTTP clients, openresty stuff?
 
 ## Applications
 
-* [Lite](Cookbook/Lite) (text editor)
+* [Lite](Lite) (text editor)
 * [Vis](vis) (text editor)
 
 ## Libraries
 
-* [lume](Cookbook/lume) - general-purpose utility library
-* [Cljlib](Cookbook/cljlib) - library that implements Clojure core functions
+* [lume](lume) - general-purpose utility library
+* [Cljlib](cljlib) - library that implements Clojure core functions
 * TODO: luafun, lunatest, and others
 * TODO: database access?
 
 ## Parsing
 
-* [Using Fennel's parser](Cookbook/parser)
-* [State-machine based parser](Cookbook/state-machine)
+* [Using Fennel's parser](parser)
+* [State-machine based parser](state-machine)
 
 ## Techniques
 
-* [Currying](Cookbook/Currying)
-* [Range iterator](Cookbook/Range-iterator)
-* [Your own modules](Cookbook/your-own-modules)
+* [Currying](Currying)
+* [Range iterator](Range-iterator)
+* [Your own modules](your-own-modules)
 * TODO: working with tables, strings, file I/O

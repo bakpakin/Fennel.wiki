@@ -1,4 +1,7 @@
-A flexible `range` iterator:
+In order to operate over a numeric range, we have the `for`
+form. However, sometimes you want an iterator; for instance when using
+`icollect` or `accumulate`, you can't use `for` directly; you need
+something like this:
 
 ```fennel
 (fn range [...]

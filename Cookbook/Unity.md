@@ -174,7 +174,7 @@ public class NLua : MonoBehaviour
 ```
 
 ### Repl
-You can integrate the repl very basically like so.
+This is a basic example of getting the fennel Repl working.
 ```fnl
 ; Assets/fennel/scripts.fnl
 ; ...
@@ -189,9 +189,10 @@ You can integrate the repl very basically like so.
 {: print-and-add
  : start-repl}
 ```
+
 ```cs
-public LuaFunction SetInput;
-public void SaveSetInput(LuaFunction luaFunction) { SetInput = luaFunction }
+public LuaFunction evalInRepl;
+public void SetEvalInRepl(LuaFunction luaFunction) { evalInRepl = luaFunction }
 public void OnValues(LuaTable vals) 
 {
     foreach (var item in vals.Values)
@@ -201,10 +202,10 @@ public void OnValues(LuaTable vals)
 }
 
 // Start the repl and save the SetInput reference
-lua.DoString("fennel.eval(\"(NLua:SaveSetInput (scripts.start-repl))\")");
+lua.DoString("fennel.eval(\"(NLua:SetEvalInRepl (scripts.start-repl))\")");
 
-// Use the SetInput reference after some input (hardcoded string here)
-SetInput.Call("(* 1 2 3)");
+// Use the evalInRepl reference after some input (hardcoded string here)
+evalInRepl.Call("(* 1 2 3)");
 ```
 
 

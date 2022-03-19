@@ -181,7 +181,7 @@ You can integrate the repl very basically like so.
 (fn start-repl []
   (let [coro (coroutine.create fennel.repl)
         options {:readChunk coroutine.yield
-                 :onValues (fn [vals] (Repl:OnValues vals))
+                 :onValues (fn [vals] (NLua:OnValues vals))
                  :onError (fn [errtype err] (print errtype err))}]
     (coroutine.resume coro options)
     (fn [input] (coroutine.resume coro input))))
@@ -192,6 +192,14 @@ You can integrate the repl very basically like so.
 ```cs
 public LuaFunction SetInput;
 public void SaveSetInput(LuaFunction luaFunction) { SetInput = luaFunction };
+public void OnValues(LuaTable vals) 
+{
+    foreach (var item in vals.Values)
+    {
+        Debug.Log("OnValues " + item.ToString());
+        }
+    }
+}
 
 // Start the repl and save the SetInput reference
 lua.DoString("fennel.eval(\"(NLua:SaveSetInput (scripts.start-repl))\")");

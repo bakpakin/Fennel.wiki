@@ -208,7 +208,33 @@ lua.DoString("fennel.eval(\"(NLua:SetEvalInRepl (scripts.start-repl))\")");
 evalInRepl.Call("(* 1 2 3)");
 ```
 
+### Better c# ergonomics
+C# has a feature known as [extension methods](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods), we can use this to simplify our usage of fennel, by introducing the `DoFnlString` function on the Lua class
 
+```c#
+using NLua;
+
+public static class LuaExtensions
+{
+    public static void DoFnlString(this Lua lua, string chunk, string saveTo = null)
+    {
+        string prefix = saveTo.IsNullOrEmpty() ? "" : saveTo + " = ";
+        lua.DoString(prefix + "fennel.eval(\"" + chunk + "\")");
+    }
+}
+
+``` 
+
+Now you can do this in your NLua Monobehaviour
+
+```c#
+// equivalent to calling fennel.eval(...) as we did before
+lua.DoFnlString("(scripts.print-and-add :wow 9 9)");
+
+// equivalent to calling result = fennel.eval(...) as we did before
+lua.DoFnlString("(scripts.print-and-add :wow 9 9)", "result");
+
+```
 
 ### Better Unity integration (to drop the .txt extension)
 You can better integrate .fnl (and .lua) files in Unity by writing a custom [ScriptedImporter](https://docs.unity3d.com/Manual/ScriptedImporters.html). This allows us to drop the .txt extension, but still treat them as a `TextAsset` in Unity. In this example we assume a Texture2D asset in an `Editor/Resources/Icon` folder for a nice icon (it will still work without)

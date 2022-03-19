@@ -1,5 +1,13 @@
 This cookbook will teach you how to setup [NLua](https://github.com/NLua/NLua) in Unity and get Fennel evaluating within your game
 
+## Table of Contents
+- [Prerequisites & NLua Installation](#prerequisites--nlua-installation)
+- [Unity MonoBehaviour Setup](#unity-monobehaviour-setup)
+- [Repl](#repl)
+- [Better C# ergonomics](#better-c-ergonomics)
+- [Better Unity integration (to drop the .txt extension)](#better-unity-integration-to-drop-the-txt-extension)
+
+
 ### Prerequisites & NLua Installation
 To use NLua with unity it requires you install dlls for both KeraLua and NLua. Those repositories explain how to build them, but this will show getting them from NuGet one time as an ease of use.
 
@@ -208,7 +216,7 @@ lua.DoString("fennel.eval(\"(NLua:SetEvalInRepl (scripts.start-repl))\")");
 evalInRepl.Call("(* 1 2 3)");
 ```
 
-### Better c# ergonomics
+### Better C# ergonomics
 C# has a feature known as [extension methods](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods), we can use this to simplify our usage of fennel, by introducing the `DoFnlString` function on the Lua class
 
 ```c#

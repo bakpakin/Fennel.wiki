@@ -170,7 +170,7 @@ public class NLua : MonoBehaviour
         // Example fennel evaluation with string storage, and retrieval in unity
         lua.DoString("stringResult = fennel.eval(\":my-string\")");
         string stringResult = (string)lua["stringResult"];
-        if (stringResult != string.Empty && stringResult != null) Debug.Log("stringResult " + stringResult);
+        if (!string.IsNullOrEmpty(stringResult)) Debug.Log("stringResult " + stringResult);
     }
 
     public void Log(object log)
@@ -226,7 +226,7 @@ public static class LuaExtensions
 {
     public static void DoFnlString(this Lua lua, string chunk, string saveTo = null)
     {
-        string prefix = saveTo.IsNullOrEmpty() ? "" : saveTo + " = ";
+        string prefix =  string.IsNullOrEmpty(saveTo) ? "" : saveTo + " = ";
         lua.DoString(prefix + "fennel.eval(\"" + chunk + "\")");
     }
 }

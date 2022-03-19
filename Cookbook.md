@@ -37,4 +37,5 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 * [Currying](Currying)
 * [Range iterator](Range-iterator)
 * [Your own modules](your-own-modules)
+* [Coroutine-based repl](Repl)
 * TODO: working with tables, strings, file I/O

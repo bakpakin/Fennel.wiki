@@ -21,7 +21,7 @@ data you're waiting for.
 Here's a example of how to do that using the
 [LÖVE](https://love2d.org) game framework:
 
-```
+```fennel
 (local fennel (require :fennel))
 
 (local input []) ; store characters as they are typed

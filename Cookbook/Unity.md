@@ -191,13 +191,12 @@ You can integrate the repl very basically like so.
 ```
 ```cs
 public LuaFunction SetInput;
-public void SaveSetInput(LuaFunction luaFunction) { SetInput = luaFunction };
+public void SaveSetInput(LuaFunction luaFunction) { SetInput = luaFunction }
 public void OnValues(LuaTable vals) 
 {
     foreach (var item in vals.Values)
     {
         Debug.Log("OnValues " + item.ToString());
-        }
     }
 }
 

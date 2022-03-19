@@ -203,8 +203,8 @@ public void OnValues(LuaTable vals)
 // Start the repl and save the SetInput reference
 lua.DoString("fennel.eval(\"(NLua:SaveSetInput (scripts.start-repl))\")");
 
-// Use the SetInput reference some input
-SetInput.Call("(* 42 10)");
+// Use the SetInput reference after some input (hardcoded string here)
+SetInput.Call("(* 1 2 3)");
 ```
 
 

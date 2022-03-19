@@ -173,6 +173,35 @@ public class NLua : MonoBehaviour
 
 ```
 
+### Repl
+You can integrate the repl very basically like so.
+```fnl
+; Assets/fennel/scripts.fnl
+; ...
+(fn start-repl []
+  (let [coro (coroutine.create fennel.repl)
+        options {:readChunk coroutine.yield
+                 :onValues (fn [vals] (Repl:OnValues vals))
+                 :onError (fn [errtype err] (print errtype err))}]
+    (coroutine.resume coro options)
+    (fn [input] (coroutine.resume coro input))))
+
+{: print-and-add
+ : start-repl}
+```
+```cs
+public LuaFunction SetInput;
+public void SaveSetInput(LuaFunction luaFunction) { SetInput = luaFunction };
+
+// Start the repl and save the SetInput reference
+lua.DoString("fennel.eval(\"(NLua:SaveSetInput (scripts.start-repl))\")");
+
+// Use the SetInput reference some input
+SetInput.Call("(* 42 10)");
+```
+
+
+
 ### Better Unity integration (to drop the .txt extension)
 You can better integrate .fnl (and .lua) files in Unity by writing a custom [ScriptedImporter](https://docs.unity3d.com/Manual/ScriptedImporters.html). This allows us to drop the .txt extension, but still treat them as a `TextAsset` in Unity. In this example we assume a Texture2D asset in an `Editor/Resources/Icon` folder for a nice icon (it will still work without)
 

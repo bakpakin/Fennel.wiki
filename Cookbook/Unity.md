@@ -86,7 +86,7 @@ For the purposes of this example we have a single `scripts.fnl.txt` file set as 
 {: print-and-add}
 ```
 
-and the NLua MonoBehaviour:
+And an NLua MonoBehaviour, noting that it copies the files out of your unity build to `Application.persistentDataPath` which may not be ideal for your game (or it may if you support modding). An alternative approach could be writing a custom lua package searcher/loader and exposing them from Unity like [this project](https://github.com/JoelCreatesGames/Unity-Lua-Fennel-Starter) does.
 
 ```c#
 using UnityEngine;

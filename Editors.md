@@ -30,6 +30,7 @@ These are all 3rd-party projects; mentions here are not endorsements.
 * [Visual Studio Code: vsc-fennel](https://github.com/kongeor/vsc-fennel) (colors only)
 * [Howl: lisp-parkour](https://repo.or.cz/lisp-parkour) (navigation, indentation, basic repl)
 * [Lite: lite-plugins](https://github.com/rxi/lite-plugins) (colors only)
+* [Sublime Text: Fennel](https://github.com/gbaptista/sublime-text-fennel) (colors and completions only)
 
 ## Extending editors with Fennel
 

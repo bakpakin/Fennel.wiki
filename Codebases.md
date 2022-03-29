@@ -83,6 +83,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fennel-cljlib](https://gitlab.com/andreyorst/fennel-cljlib) Functions and macros from [clojure.core](https://clojure.github.io/clojure/clojure.core-api.html) namespace
 * [lazy-seq](https://github.com/andreyorst/lazy-seq) Sequence manipulation library with Clojure-like lazy sequences.
 * [fspec](https://github.com/gbaptista/fspec) A wrapper that tweaks LuaUnit for testing
+* [supernova](https://github.com/gbaptista/supernova#fennel) Terminal string styling. Put some color in your console.
 
 ## Tools
 

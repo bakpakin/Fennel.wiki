@@ -20,6 +20,7 @@ Fennel works but isn't officially supported on:
   (Performance-focused LuaJIT fork)
 * [Cobalt](https://github.com/SquidDev/Cobalt) (Java virtual machine)
 * [NLua](https://github.com/nlua/nlua) (.NET runtime)
+* [Sweet Moon](https://github.com/gbaptista/sweet-moon) (Ruby runtime)
 
 Fennel does not work on these due to bugs in the Lua implementations:
 

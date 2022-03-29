@@ -82,6 +82,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [itable](https://gitlab.com/andreyorst/itable) Immutable table manipulation library
 * [fennel-cljlib](https://gitlab.com/andreyorst/fennel-cljlib) Functions and macros from [clojure.core](https://clojure.github.io/clojure/clojure.core-api.html) namespace
 * [lazy-seq](https://github.com/andreyorst/lazy-seq) Sequence manipulation library with Clojure-like lazy sequences.
+* [fspec](https://github.com/gbaptista/fspec) A wrapper that tweaks LuaUnit for testing
 
 ## Tools
 
@@ -90,3 +91,5 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
 * [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Convert docstrings into markdown files.
 * [include-fnl](https://git.sr.ht/~ioiojo/include-fnl) Embed Fennel modules in Rust.
+* [sweet-moon](https://github.com/gbaptista/sweet-moon) Embed Fennel code in Ruby.
+* [fnx](https://github.com/gbaptista/fnx) A package manager for Fennel.

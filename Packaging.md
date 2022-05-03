@@ -7,6 +7,7 @@ Fennel is currently packaged & maintained on the following systems:
 * [Arch Linux](https://aur.archlinux.org/packages/fennel/) (Maintainer: Katie Wolfe <wolfe@katie.host>)
 * [Fedora](https://fedora.pkgs.org/rawhide/fedora-x86_64/fennel-0.6.0-1.fc34.noarch.rpm.html) (Maintainer: Michel Salim)
 * [FreeBSD](https://www.freshports.org/lang/fennel) (Maintainer: Joe Mingrone <jrm@FreeBSD.org)
+* [Gentoo dm9pZCAq overlay](https://github.com/gentoo-mirror/dm9pZCAq/tree/master/dev-lang/fennel) (Maintainer: dm9pZCAq)
 * [Guix](https://guix.gnu.org/en/packages/fennel-0.7.0/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 * [Luarocks](https://luarocks.org/modules/technomancy/fennel) (Maintainer: Phil Hagelberg)

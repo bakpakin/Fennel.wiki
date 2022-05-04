@@ -59,6 +59,7 @@ Use Fennel instead of Lua to configure/script your software:
 * **shell/process library**: macros for shelling out to programs as if they were functions
 * add support for **multiple versions of Fennel** to the web repl on fennel-lang.org
 * Use Fennel to [script](https://manual.ardour.org/scripting/) the ardour digital audio workstation over a repl.
+* [Use HsLua to embed Fennel inside your Haskell program](http://jackkelly.name/blog/archives/2022/05/01/haskell_lua_and_fennel/)
 
 ## Support / more resources
 

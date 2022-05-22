@@ -55,13 +55,12 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [WtKTotF](https://github.com/vaartis/someone/tree/wtktotf/resources/mods/wtktotf)
 * [HoneyLisp](https://bitbucket.org/SpindleyQ/honeylisp/src/main/) A live-programming game development environment for Apple ][
 
-## Other
+## Other Applications
 
 * [P'engbot](https://git.sr.ht/~technomancy/pengbot) An IRC and Fediverse bot, active in `#fennel` on libera
 * [Polywell](https://git.sr.ht/~technomancy/polywell) A text editor and repl; originally written in Lua but in the process of being ported to Fennel
 * [Shevek](https://git.sr.ht/~technomancy/shevek) An [nREPL](https://nrepl.org/nrepl/beyond_clojure.html) client
 * [fennel-lang.org](https://github.com/technomancy/fennel-lang.org/) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
-* [Takver](https://git.sr.ht/~technomancy/takver) Fennel program REPL for microcontrollers
 * [tlog](https://github.com/martinklepsch/tlog) a [timetrap](https://github.com/samg/timetrap/) inspired terminal time tracker
 * [Spacehammer](https://github.com/agzam/spacehammer) a [Hammerspoon](https://www.hammerspoon.org) config inspired by [Spacemacs](https://www.spacemacs.org)
 * [Antifennel](https://git.sr.ht/~technomancy/antifennel) Compile Lua to Fennel
@@ -71,6 +70,8 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [apiales](https://github.com/oatberry/apiales) An unserious compiler for a C-ish language to a RISCV-ish architecture.
 * [Taverner](https://git.sr.ht/~technomancy/taverner) An IRC server
 * [Just Browsing](https://github.com/telent/just) a rudimentary web browser (simple wrapper around [WebkitGTK](https://webkitgtk.org/), using [LGI](https://github.com/pavouk/lgi/))
+* [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
+* [SquirtleCI](https://git.sr.ht/~technomancy/squirtleci/) A tool to view CircleCI pipeline results from the shell.
 
 ## Libraries
 
@@ -85,11 +86,10 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fspec](https://github.com/gbaptista/fspec) A wrapper that tweaks LuaUnit for testing
 * [supernova](https://github.com/gbaptista/supernova#fennel) Terminal string styling. Put some color in your console.
 
-## Tools
+## Tools for working with Fennel code
 
 * [fnlfmt](https://git.sr.ht/~technomancy/fnlfmt) Formatter
 * [toAPK](https://gitlab.com/Durrendal/toAPK.git) Alpine APKBUILD Conversion Tool
-* [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
 * [fenneldoc](https://gitlab.com/andreyorst/fenneldoc) Convert docstrings into markdown files.
 * [include-fnl](https://git.sr.ht/~ioiojo/include-fnl) Embed Fennel modules in Rust.
 * [sweet-moon](https://github.com/gbaptista/sweet-moon) Embed Fennel code in Ruby.

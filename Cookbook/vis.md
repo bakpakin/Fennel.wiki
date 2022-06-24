@@ -25,7 +25,7 @@ Create an example config called `~/.config/vis/config.fnl`
 (nmap ";;" :<vis-window-next>)
 ```
 
-Make sure that the path to [fennel.lua](https://github.com/bakpakin/Fennel/blob/main/bootstrap/fennel.lua) is `~/.config/vis/fennel.lua`
+Make sure that the path to the [bootstrap compiler](https://github.com/bakpakin/Fennel/blob/main/bootstrap/fennel.lua) is `~/.config/vis/fennel.lua`
 
 You can use [antifennel](https://fennel-lang.org/see) if you need help converting lua code to fennel.
 

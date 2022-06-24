@@ -32,8 +32,7 @@ You can use [antifennel](https://fennel-lang.org/see) if you need help convertin
 An alternative approach to configuring vis with fennel is to compile a fennel file to lua:
 
 ```
-$ fennel --compile visrc.fnl > visrc.lua
-$ cp visrc.lua ~/.config/vis/visrc.lua
+$ fennel --compile visrc.fnl > ~/.config/vis/visrc.lua
 ```
 
 ## visrc.fnl

@@ -35,6 +35,8 @@ An alternative approach to configuring vis with fennel is to compile a fennel fi
 $ fennel --compile visrc.fnl > ~/.config/vis/visrc.lua
 ```
 
+Now run `vis` with your newly compiled `visrc.lua` config file.
+
 ## visrc.fnl
 ```
 (require :vis)
@@ -53,5 +55,3 @@ $ fennel --compile visrc.fnl > ~/.config/vis/visrc.lua
 (nmap ";;" :<vis-window-next>)
 
 ```
-
-Now run `vis` with your newly compiled `visrc.lua` config file.

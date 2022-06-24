@@ -55,4 +55,4 @@ $ fennel --compile visrc.fnl > visrc.lua
 $ cp visrc.lua ~/.config/vis/visrc.lua
 ```
 
-Now run vis with your newly compiled visrc config file.
+Now run `vis` with your newly compiled visrc config file.

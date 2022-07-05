@@ -12,9 +12,9 @@ In this case, the code is AOT-compiled to Lua.
 
 (fn on-paddle? []
   (or (and (< state.x 20)
-           (< state.left state.y) (< state.y (+ state.left 100)))
+           (< state.left state.y (+ state.left 100)))
       (and (< (- w 20) state.x)
-           (< state.right state.y) (< state.y (+ state.right 100)))))
+           (< state.right state.y (+ state.right 100)))))
 
 (fn love.update [dt]
   (set state.x (+ state.x (* state.dx dt ball-speed)))

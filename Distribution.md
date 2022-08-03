@@ -73,7 +73,7 @@ under a different name.
 
 The `--compile-binary` method can also be used to distribute standalone
 programs that use C libraries, but it's more complicated and doesn't
-always work with all libraries; see the [Cookbook HTTP](Cookbook-http)
+always work with all libraries; see the [HTTP](http)
 page for details.
 
 ## LÖVE (love2d)

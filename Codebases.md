@@ -28,6 +28,7 @@ much concern for long-term readability.
 * [Soko](https://git.ed1.club/equa/soko.git/)
 * [Axion Scion](https://gitlab.com/alexjgriffith/axion-scion)
 * [Rocket Kiwi 2](https://hg.sr.ht/~icefox/algj2021/)
+* [Planetquake](https://actuallyalys.itch.io/planetquake)
 
 See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
 

@@ -17,8 +17,8 @@ These are all 3rd-party projects; mentions here are not endorsements.
 ## Built-in support
 
 * [TIC-80](https://tic80.com)
-* [Vis](https://github.com/martanne/vis)
-* [Textadept](https://github.com/orbitalquark/textadept)
+* [Vis](https://github.com/martanne/vis) (colors only)
+* [Textadept](https://github.com/orbitalquark/textadept) (colors only)
 * [SciTE](https://scintilla.org/) and other editors using scintilla like [ZeroBrane Studio](https://studio.zerobrane.com/)
 * [Kakoune](http://kakoune.org/)
 
@@ -28,7 +28,9 @@ These are all 3rd-party projects; mentions here are not endorsements.
 * [Vim: fennel.vim](https://github.com/jaawerth/fennel.vim) (colors and indentation) - maintained fork of [bakpakin/fennel.vim](https://github.com/bakpakin/fennel.vim)
 * [NeoVim: conjure](https://conjure.fun/) (repl support, supplements fennel.vim)
 * [Visual Studio Code: vsc-fennel](https://github.com/kongeor/vsc-fennel) (colors only)
-* [Howl: lisp-parkour](https://repo.or.cz/lisp-parkour) (navigation, indentation, basic repl)
+* [Vis: vis-parkour](https://repo.or.cz/vis-parkour) (structured editing, autoindent, basic REPL)
+* [Textadept: ta-parkour](https://repo.or.cz/ta-parkour) (structured editing, autoindent, basic REPL)
+* [Howl: howl-parkour](https://repo.or.cz/howl-parkour) (structured editing, autoindent, basic REPL)
 * [Lite: lite-plugins](https://github.com/rxi/lite-plugins) (colors only)
 * [Sublime Text: Fennel](https://github.com/gbaptista/sublime-text-fennel) (colors and completions)
 

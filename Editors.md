@@ -36,5 +36,5 @@ These are all 3rd-party projects; mentions here are not endorsements.
 
 ## Extending editors with Fennel
 
-* [NeoVim: hotpot](https://github.com/rktjmp/hotpot.nvim)
+* NeoVim: [hotpot](https://github.com/rktjmp/hotpot.nvim), [tangerine](https://github.com/udayvir-singh/tangerine.nvim) or [aniseed](https://github.com/Olical/aniseed)
 * [Kakoune: luar](https://github.com/gustavo-hms/luar)

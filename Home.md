@@ -5,6 +5,7 @@ Lists of:
 * [Codebases](Codebases) written in Fennel
 * [Editor support](Editors) for Fennel
 * [Package managers](Packaging) that include Fennel
+* [Writing](Writing) about Fennel
 
 ## Lua Runtimes
 

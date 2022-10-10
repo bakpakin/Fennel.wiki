@@ -48,6 +48,7 @@ These tools support Fennel right out of the box:
 * [Linguist](https://github.com/github/linguist) syntax highlighting and language breakdown graphs library, used by Github
 * [tree-sitter-fennel](https://github.com/travonted/tree-sitter-fennel) Fennel grammar for [Tree-sitter](https://tree-sitter.github.io/tree-sitter/), which in turns allows editors that use it (Neovim for example) to have syntax highlighting for Fennel
 * [fennel-ls](https://sr.ht/~xerool/fennel-ls/) A language server for intelligent editing of the Fennel Programming Language
+* [fennel-language-server](https://github.com/rydesun/fennel-language-server) Fennel language server protocol (LSP) support, written in Rust.
 * [scintilla](https://scintilla.org) is a text editor component that contains [an LPeg grammar for Fennel](https://github.com/orbitalquark/scintillua/blob/default/lexers/fennel.lua)
 
 ## Scripting via embedded Fennel

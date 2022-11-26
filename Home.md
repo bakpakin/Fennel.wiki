@@ -20,8 +20,9 @@ Fennel works but isn't officially supported on:
 * [RaptorJIT](https://github.com/raptorjit/raptorjit/)
   (Performance-focused LuaJIT fork)
 * [Cobalt](https://github.com/SquidDev/Cobalt) (Java virtual machine)
-* [NLua](https://github.com/nlua/nlua) (.NET runtime)
-* [Sweet Moon](https://github.com/gbaptista/sweet-moon) (Ruby runtime)
+* [gopher-lua](https://github.com/yuin/gopher-lua) (Golang)
+* [NLua](https://github.com/nlua/nlua) (.NET PUC bindings)
+* [Sweet Moon](https://github.com/gbaptista/sweet-moon) (Ruby PUC/LuaJIT bindings)
 
 Fennel does not work on these due to bugs in the Lua implementations:
 

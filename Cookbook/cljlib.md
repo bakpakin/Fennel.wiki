@@ -36,7 +36,7 @@ The source code can be found at https://gitlab.com/andreyorst/fennel-cljlib.
 (bar 1 2 3 4) ;; => 10
 ```
 
-Most of functions in this library implemented with this macro.
+Most functions in this library are implemented with this macro.
 
 ## `into` transform sequential tables into associative, and back
 ```

@@ -51,6 +51,10 @@ These tools support Fennel right out of the box:
 * [fennel-language-server](https://github.com/rydesun/fennel-language-server) Fennel language server protocol (LSP) support, written in Rust.
 * [scintilla](https://scintilla.org) is a text editor component that contains [an LPeg grammar for Fennel](https://github.com/orbitalquark/scintillua/blob/default/lexers/fennel.lua)
 
+These tools support Fennel with some manual tweaks:
+
+* [bat](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions) A **cat(1)** clone with syntax highlighting and Git integration.
+
 ## Scripting via embedded Fennel
 
 Use Fennel instead of Lua to configure/script your software:

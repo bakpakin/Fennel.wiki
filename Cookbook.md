@@ -38,4 +38,5 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 * [Range iterator](Range-iterator)
 * [Your own modules](your-own-modules)
 * [Coroutine-based repl](Repl)
+* [Socket-based networked text game](Mud)
 * TODO: working with tables, strings, file I/O

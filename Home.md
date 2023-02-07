@@ -30,6 +30,7 @@ Fennel does not work on these due to bugs in the Lua implementations:
 * [luaj](https://github.com/luaj/luaj/issues/6) (Java virtual machine)
 * [rembulan](https://github.com/mjanicek/rembulan/issues/17) (Java virtual machine)
 * [moonsharp](https://github.com/moonsharp-devs/moonsharp/issues/285) (.NET runtime)
+* [guile-lua-rebirth](https://gitlab.com/NalaGinrut/guile-lua-rebirth/-/issues/8) (Guile)
 
 (This only means that they cannot run the Fennel compiler. Code written
 in Fennel and then AOT-compiled to Lua will of course work fine.)

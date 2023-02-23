@@ -95,3 +95,4 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [include-fnl](https://git.sr.ht/~ioiojo/include-fnl) Embed Fennel modules in Rust.
 * [sweet-moon](https://github.com/gbaptista/sweet-moon) Embed Fennel code in Ruby.
 * [fnx](https://github.com/gbaptista/fnx) A package manager for Fennel.
+* [fennel-ls](https://sr.ht/~xerool/fennel-ls/) Language Server for Fennel.

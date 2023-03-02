@@ -96,3 +96,4 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [sweet-moon](https://github.com/gbaptista/sweet-moon) Embed Fennel code in Ruby.
 * [fnx](https://github.com/gbaptista/fnx) A package manager for Fennel.
 * [fennel-ls](https://sr.ht/~xerool/fennel-ls/) Language Server for Fennel.
+* [fennel-highlight](https://github.com/firoxer/fennel-highlight) Convert Fennel (and Lua) to syntax highlighted HTML

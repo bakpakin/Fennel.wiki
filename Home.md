@@ -3,6 +3,7 @@ Welcome to the Fennel wiki!
 Lists of:
 
 * [Codebases](Codebases) written in Fennel
+* [Cookbook](Cookbook) of Fennel programming techniques
 * [Editor support](Editors) for Fennel
 * [Package managers](Packaging) that include Fennel
 * [Writing](Writing) about Fennel
@@ -34,6 +35,9 @@ Fennel does not work on these due to bugs in the Lua implementations:
 
 (This only means that they cannot run the Fennel compiler. Code written
 in Fennel and then AOT-compiled to Lua will of course work fine.)
+
+There are different [ways to distribute](Distribution) Fennel code
+depending on the context.
 
 ## Tools
 

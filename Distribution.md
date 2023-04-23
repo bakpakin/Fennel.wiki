@@ -40,9 +40,9 @@ modules which you wouldn't otherwise need.
 
 If you want to distribute something that works on systems that don't
 already have Lua, you can compile a binary that includes Lua along
-with your program. You will have to compile a separate binary for every
-OS+architecture you want to support, but this can be completely
-standalone.
+with your program using the `--compile-binary` flag. You will have to
+compile a separate binary for every OS+architecture you want to
+support, but this can be completely standalone.
 
 You can include a Makefile rule which fetches and compiles the version
 of Lua you want to use, and cross-compiles it by setting `CC`:
@@ -73,8 +73,7 @@ under a different name.
 
 The `--compile-binary` method can also be used to distribute standalone
 programs that use C libraries, but it's more complicated and doesn't
-always work with all libraries; see the [HTTP](http)
-page for details.
+always work with all libraries; see the [HTTP](http) page for details.
 
 ## LÖVE (love2d)
 

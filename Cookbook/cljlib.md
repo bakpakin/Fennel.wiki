@@ -3,7 +3,7 @@ The source code can be found at https://gitlab.com/andreyorst/fennel-cljlib.
 
 ## `fn*` create single and multi-arity functions
 
-```
+```fennel
 (import-macros {: fn*} :cljlib)
 ```
 

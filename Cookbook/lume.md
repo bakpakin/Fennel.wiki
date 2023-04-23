@@ -11,7 +11,7 @@ You can install Lume via luarocks, or else you can just download the
 lume.lua file from its repository and drop that into your project
 directory.
 
-```clj
+```fennel
 (local lume (require :lume))
 
 (local kv {:abc 123 :def 456 :xyz 789})

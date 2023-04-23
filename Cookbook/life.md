@@ -5,7 +5,7 @@ Left click to set a cell; right click to advance a frame.
 
 See it [running](https://tic80.com/play?cart=656).
 
-```clj
+```fennel
 ;; author: technomancy
 ;; script: fennel
 ;; input: mouse

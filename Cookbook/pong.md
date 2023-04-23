@@ -2,7 +2,7 @@ This is about the simplest possible game you can make with [LÖVE](https://love2
 
 In this case, the code is AOT-compiled to Lua.
 
-```clj
+```fennel
 ;; run `fennel --compile pong.fnl > main.lua; love .` to run this code
 (local (speed ball-speed) (values 10 200))
 (local state {:x 100 :y 100 :dx 2 :dy 1 :left 10 :right 10})

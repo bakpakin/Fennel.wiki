@@ -4,7 +4,7 @@ This code assumes you're interacting with a JSON-based API. We use
 [dkjson](http://dkolf.de/src/dkjson-lua.fsl/home) here because it's
 pure-lua, which eases distribution.
 
-```clj
+```fennel
 (include :cURL.impl.cURL) ; only necessary for standalone builds
 (local curl (require :cURL))
 (local json (require :dkjson))

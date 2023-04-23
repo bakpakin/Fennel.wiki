@@ -1,6 +1,6 @@
 Parse a file and determine the length of all the functions inside it.
 
-```clj
+```fennel
 (local fennel (require :fennel))
 (local v (require :fennelview))
 

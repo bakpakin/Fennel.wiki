@@ -1,4 +1,4 @@
-```clj
+```fennel
 ;; Because Fennel has tail-call optimization, you can use direct function calls
 ;; to construct a state machine for parsing. This code constructs a parser for
 ;; strings that use # and {} as tags and delimiters to structure text. For

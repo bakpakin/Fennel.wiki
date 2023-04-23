@@ -16,13 +16,13 @@ like a set using a metatable on a regular table, currently
 
 The metatable in question should emit the table in a notation like this:
 
-```clj
+```fennel
 (@require:my.lib/set [:a :b :c])
 ```
 
 This parses to the following form:
 
-```clj
+```fennel
 ((. (require :my.lib) :set) [:a :b :c])
 ```
 

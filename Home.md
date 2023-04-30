@@ -8,6 +8,9 @@ Lists of:
 * [Package managers](Packaging) that include Fennel
 * [Writing](Writing) about Fennel
 
+There are many different [ways to distribute](Distribution) Fennel code
+depending on the context.
+
 ## Lua Runtimes
 
 Fennel is officially supported on:
@@ -15,15 +18,19 @@ Fennel is officially supported on:
 * [PUC Lua](https://www.lua.org) versions 5.1, 5.2, 5.3, and 5.4
 * [LuaJIT](https://luajit.org)
 
-Fennel works but isn't officially supported on:
+Fennel works but isn't officially supported on these Lua implementations:
 
 * [Fengari](https://fengari.io/) (Javascript runtime)
 * [RaptorJIT](https://github.com/raptorjit/raptorjit/)
   (Performance-focused LuaJIT fork)
 * [Cobalt](https://github.com/SquidDev/Cobalt) (Java virtual machine)
 * [gopher-lua](https://github.com/yuin/gopher-lua) (Golang)
-* [NLua](https://github.com/nlua/nlua) (.NET PUC bindings)
-* [Sweet Moon](https://github.com/gbaptista/sweet-moon) (Ruby PUC/LuaJIT bindings)
+
+You can also use it with these bindings to PUC:
+
+* [NLua](https://github.com/nlua/nlua) (.NET)
+* [Sweet Moon](https://github.com/gbaptista/sweet-moon) (Ruby, also supports LuaJIT)
+* [HsLua](https://hslua.org/) (Haskell)
 
 Fennel does not work on these due to bugs in the Lua implementations:
 
@@ -33,11 +40,8 @@ Fennel does not work on these due to bugs in the Lua implementations:
 * [moonsharp](https://github.com/moonsharp-devs/moonsharp/issues/285) (.NET runtime)
 * [guile-lua-rebirth](https://gitlab.com/NalaGinrut/guile-lua-rebirth/-/issues/8) (Guile)
 
-(This only means that they cannot run the Fennel compiler. Code written
-in Fennel and then AOT-compiled to Lua will of course work fine.)
-
-There are different [ways to distribute](Distribution) Fennel code
-depending on the context.
+This only means that they cannot run the Fennel compiler. Code written
+in Fennel and then AOT-compiled to Lua will usually work fine.
 
 ## Tools
 
@@ -67,6 +71,7 @@ Use Fennel instead of Lua to configure/script your software:
 * [awesome-wm](https://gist.github.com/christoph-frick/d3949076ffc8d23e9350d3ea3b6e00cb) (How to use Fennel to configure the window manager [awesome](https://awesomewm.org/))
 * [OpenResty REST API](https://github.com/christoph-frick/openresty-fennel-rest-api) (Example project for building a JSON REST API with Fennel on [OpenResty](https://openresty.org/en/))
 * [Neovim](https://neovim.io/) (It can be configured in Lua and thanks to [Hotpot](https://github.com/rktjmp/hotpot.nvim) you can use Fennel wherever Lua is supported (which is pretty much everywhere: plugins, colors, syntax, etc.))
+* [Spacehammer](https://github.com/agzam/spacehammer) (keyboard-driven workflows for Mac OS)
 
 ## Project ideas
 

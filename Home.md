@@ -21,8 +21,7 @@ Fennel is officially supported on:
 Fennel works but isn't officially supported on these Lua implementations:
 
 * [Fengari](https://fengari.io/) (Javascript runtime)
-* [RaptorJIT](https://github.com/raptorjit/raptorjit/)
-  (Performance-focused LuaJIT fork)
+* [RaptorJIT](https://github.com/raptorjit/raptorjit/) (LuaJIT fork)
 * [Cobalt](https://github.com/SquidDev/Cobalt) (Java virtual machine)
 * [gopher-lua](https://github.com/yuin/gopher-lua) (Golang)
 
@@ -72,14 +71,6 @@ Use Fennel instead of Lua to configure/script your software:
 * [OpenResty REST API](https://github.com/christoph-frick/openresty-fennel-rest-api) (Example project for building a JSON REST API with Fennel on [OpenResty](https://openresty.org/en/))
 * [Neovim](https://neovim.io/) (It can be configured in Lua and thanks to [Hotpot](https://github.com/rktjmp/hotpot.nvim) you can use Fennel wherever Lua is supported (which is pretty much everywhere: plugins, colors, syntax, etc.))
 * [Spacehammer](https://github.com/agzam/spacehammer) (keyboard-driven workflows for Mac OS)
-
-## Project ideas
-
-* **matrix bot**: Or library for accessing Matrix protocol
-* **shell/process library**: macros for shelling out to programs as if they were functions
-* add support for **multiple versions of Fennel** to the web repl on fennel-lang.org
-* Use Fennel to [script](https://manual.ardour.org/scripting/) the ardour digital audio workstation over a repl.
-* [Use HsLua to embed Fennel inside your Haskell program](http://jackkelly.name/blog/archives/2022/05/01/haskell_lua_and_fennel/)
 
 ## Support / more resources
 

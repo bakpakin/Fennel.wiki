@@ -100,3 +100,7 @@ called in other cases which don't correspond with my intuition about
 I would like a hook to cover every time a lexical variable is
 referenced. Ideally this hook would give clear indication on whether
 something is being assigned/overwritten, vs read, vs mutated.
+
+### __fennelrest
+This has been discussed as a possibility in the irc. Not sure if
+the "destructure" is sufficient, or if more hooks are needed.

@@ -34,6 +34,10 @@ These are all 3rd-party projects; mentions here are not endorsements.
 * [Lite: lite-plugins](https://github.com/rxi/lite-plugins) (colors only)
 * [Sublime Text: Fennel](https://github.com/gbaptista/sublime-text-fennel) (colors and completions)
 
+If your text editor supports the [Language Server Protocol](https://langserver.org/) then
+you can use [fennel-ls](https://git.sr.ht/~xerool/fennel-ls) to get
+access to a number of useful static analysis features.
+
 ## Extending editors with Fennel
 
 * NeoVim: [hotpot](https://github.com/rktjmp/hotpot.nvim), [tangerine](https://github.com/udayvir-singh/tangerine.nvim) or [aniseed](https://github.com/Olical/aniseed)

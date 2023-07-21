@@ -8,7 +8,7 @@ Fennel is currently packaged & maintained on the following systems:
 * [Fedora](https://packages.fedoraproject.org/pkgs/fennel/fennel/) (Maintainer: Michel Salim)
 * [FreeBSD](https://www.freshports.org/lang/fennel) (Maintainer: Joe Mingrone <jrm@FreeBSD.org>)
 * [Gentoo dm9pZCAq overlay](https://github.com/gentoo-mirror/dm9pZCAq/tree/master/dev-lang/fennel) (Maintainer: dm9pZCAq)
-* [Guix](https://guix.gnu.org/en/packages/fennel-1.2.0/) (Maintainer: Paul A. Patience)
+* [Guix](https://packages.guix.gnu.org/packages/fennel/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 * [Luarocks](https://luarocks.org/modules/technomancy/fennel) (Maintainer: Phil Hagelberg)
 * [Nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/lua-modules/generated-packages.nix#L456) (Maintainer: Gabriel Fontes a.k.a. misterio77) - package name is `luaPackages.fennel`

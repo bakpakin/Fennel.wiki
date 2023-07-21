@@ -11,7 +11,7 @@ Fennel is currently packaged & maintained on the following systems:
 * [Guix](https://packages.guix.gnu.org/packages/fennel/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 * [Luarocks](https://luarocks.org/modules/technomancy/fennel) (Maintainer: Phil Hagelberg)
-* [Nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/lua-modules/generated-packages.nix#L456) (Maintainer: Gabriel Fontes a.k.a. misterio77) - package name is `luaPackages.fennel`
+* [Nix](https://search.nixos.org/packages?query=fennel) (Maintainer: Gabriel Fontes a.k.a. misterio77) - package name is `luaPackages.fennel`
 * [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)
 * [Pacstall](https://github.com/pacstall/pacstall-programs/blob/master/packages/fennel/fennel.pacscript) (Maintainer: wizard-28 <<wiz28@protonmail.com>>) (works on Debian-based distros)
 

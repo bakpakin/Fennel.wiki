@@ -5,7 +5,7 @@ Fennel is currently packaged & maintained on the following systems:
 
 * [Alpine Linux](https://pkgs.alpinelinux.org/package/edge/community/x86/fennel) (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
 * [Arch Linux](https://archlinux.org/packages/extra/any/fennel/) (Maintainer: George Rawlinson)
-* [Fedora](https://fedora.pkgs.org/rawhide/fedora-x86_64/fennel-0.6.0-1.fc34.noarch.rpm.html) (Maintainer: Michel Salim)
+* [Fedora](https://packages.fedoraproject.org/pkgs/fennel/fennel/) (Maintainer: Michel Salim)
 * [FreeBSD](https://www.freshports.org/lang/fennel) (Maintainer: Joe Mingrone <jrm@FreeBSD.org>)
 * [Gentoo dm9pZCAq overlay](https://github.com/gentoo-mirror/dm9pZCAq/tree/master/dev-lang/fennel) (Maintainer: dm9pZCAq)
 * [Guix](https://guix.gnu.org/en/packages/fennel-1.2.0/) (Maintainer: Paul A. Patience)

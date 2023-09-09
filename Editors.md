@@ -29,10 +29,12 @@ These are all 3rd-party projects; mentions here are not endorsements.
 * [Vim: fennel.vim](https://github.com/jaawerth/fennel.vim) (colors and indentation) - maintained fork of [bakpakin/fennel.vim](https://github.com/bakpakin/fennel.vim)
 * [NeoVim: conjure](https://conjure.fun/) (repl support, supplements fennel.vim)
 * [Visual Studio Code: vsc-fennel](https://github.com/kongeor/vsc-fennel) (colors only)
+* [Visual Studio Code: vscode-fennel-ls](https://codeberg.org/adjuvant/vscode-fennel-ls) (static analysis)
 * [Vis: vis-parkour](https://repo.or.cz/vis-parkour) (structured editing, autoindent, basic REPL)
 * [Textadept: ta-parkour](https://repo.or.cz/ta-parkour) (structured editing, autoindent, basic REPL)
 * [Howl: howl-parkour](https://repo.or.cz/howl-parkour) (structured editing, autoindent, basic REPL)
 * [Lite: lite-plugins](https://github.com/rxi/lite-plugins) (colors only)
+* [Lite-XL: lite-xl-plugins, lite-xl-lsp](https://github.com/lite-xl/lite-xl) (most things, try [this fork][1] for preconfigured Fennel support)
 * [Sublime Text: Fennel](https://github.com/gbaptista/sublime-text-fennel) (colors and completions)
 
 If your text editor supports the [Language Server Protocol](https://langserver.org/) then
@@ -43,3 +45,5 @@ access to a number of useful static analysis features.
 
 * NeoVim: [hotpot](https://github.com/rktjmp/hotpot.nvim), [tangerine](https://github.com/udayvir-singh/tangerine.nvim) or [aniseed](https://github.com/Olical/aniseed)
 * [Kakoune: luar](https://github.com/gustavo-hms/luar)
+
+[1]: https://github.com/technomancy/lite-xl

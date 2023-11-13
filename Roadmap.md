@@ -22,26 +22,12 @@ Can we remove all "calls" from patterns and make them look like pure data?
 
 Discussion: https://lists.sr.ht/~technomancy/fennel/%3C87fs3c44ry.fsf%40hagelb.org%3E
 
-## debug-repl
-
-It should be trivial to drop a scope-aware debugging repl anywhere.
-
-Prototype: https://lists.sr.ht/~technomancy/fennel/patches/44820
-
 ## single-file macro/runtime (extract-macros?)
 
 Currently it's very difficult to ship a single-file library that can
 be used as a runtime module but also contains macros.
 
 Discussion: https://lists.sr.ht/~technomancy/fennel/%3C87y1huumlm.fsf%40gmail.com%3E
-
-## Require-field notation
-
-See [the require-field](RequireField) page.
-
-## Parser Macros
-
-See [the parser macros](ParserMacros) page.
 
 ## Relative requires
 
@@ -65,3 +51,26 @@ with metadata better.
 We might also consider moving AST metadata to use the same system; the
 current system is a bit of a mishmash since lists and non-list tables
 are treated differently.
+
+## Improving Plugin Hooks
+
+The hooks system in the compiler is currently somewhat ad-hoc.
+
+See [the compiler plugin hooks](CompilerPluginHooks) page.
+
+## Macro Sandbox Granularity Control
+
+The sandbox used for macros is currently all-or-nothing. If you want
+access to the filesystem within a macro module, then you need to
+disable the macro sandbox entirely. This is not ideal; we should [allow
+you to specify that a given macro should have access to a given
+directory](CompilerSandboxGranularity), etc.
+
+## Require-field notation
+
+See [the require-field](RequireField) page.
+
+## Parser Macros
+
+See [the parser macros](ParserMacros) page.
+

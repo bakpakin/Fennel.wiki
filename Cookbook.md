@@ -19,7 +19,7 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 * [Lite](Lite) (text editor)
 * [Vis](vis) (text editor)
-* [Luakit](https://github.com/bakpakin/Fennel/wiki/Luakit-Configuration) (web browser)
+* [Luakit](Luakit-Configuration) (web browser)
 
 ## Libraries
 

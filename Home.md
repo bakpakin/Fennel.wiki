@@ -79,5 +79,5 @@ Use Fennel instead of Lua to configure/script your software:
   - [Lua documentation](http://www.lua.org/docs.html) - documentation on the Lua language, including the reference manual
   - [Lua forum](https://luaforum.com) - a beginner friendly Lua community
 - There are lots of recordings of great talks from
-  [FennelConf](https://conf.fennel-lang.org) on a variety of different
+  [FennelConf](https://conf.fennel-lang.org/all) on a variety of different
   Fennel topics.

@@ -15,17 +15,6 @@ Fennel is currently packaged & maintained on the following systems:
 * [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)
 * [Pacstall](https://github.com/pacstall/pacstall-programs/blob/master/packages/fennel/fennel.pacscript) (Maintainer: wizard-28 <<wiz28@protonmail.com>>) (works on Debian-based distros)
 
-Luarocks is somewhat special in that it be used on many different operating
-systems. Once you've installed Luarocks, you can install Fennel by:
-
- 1. Ensuring the `~/.luarocks/bin` directory is added to your shell's `$PATH`.
- 2. Running `luarocks --local install fennel` to install for your user.
- 3. Running `fennel --help` to confirm the installation succeeded.
-
-See the [LuaRocks path docs](https://github.com/luarocks/luarocks/wiki/path)
-for more information.
-
-
 
 # For Packagers:
 
@@ -75,8 +64,8 @@ Simply invoke the following in your build form
 The following files should be accounted for in the Fennel package:
 
 * `fennel`: the executable
-* `fennel.1`: the man page
 * `fennel.lua`: the compiler, as a Lua library
+* the contents of the `man` directory
 
 You can run `sudo make install` to handle installing these three,
 though you might want to override `DESTDIR` or `PREFIX`.

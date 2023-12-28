@@ -8,7 +8,7 @@ Note that most of these games were created during the constraints of
 various game jams, and thus often are thrown together quickly without
 much concern for long-term readability.
 
-* [EXO_encounter 667](https://gitlab.com/technomancy/exo-encounter-667)
+* [EXO_encounter 667](https://git.sr.ht/~technomancy/exo-encounter-667)
 * [Always Kill your Heroes](https://gitlab.com/alexjgriffith/always-kill-your-heroes)
 * [Fallen](https://gitlab.com/alexjgriffith/fallen)
 * [Slime the World](https://github.com/TsarFox/slime-the-world)
@@ -27,7 +27,6 @@ much concern for long-term readability.
 * [Space Dwarf](https://gitlab.com/alexjgriffith/space-dwarf)
 * [Soko](https://git.ed1.club/equa/soko.git/)
 * [Axion Scion](https://gitlab.com/alexjgriffith/axion-scion)
-* [Rocket Kiwi 2](https://hg.sr.ht/~icefox/algj2021/)
 * [Planetquake](https://actuallyalys.itch.io/planetquake)
 * [Spooks-Be-Gone, LLC](https://actuallyalys.itch.io/spooks-be-gone-llc)
 

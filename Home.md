@@ -61,7 +61,7 @@ These tools support Fennel right out of the box:
 
 These tools support Fennel with some manual tweaks:
 
-* [bat](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions) A **cat(1)** clone with syntax highlighting and Git integration.
+* [bat](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions) A **cat(1)** clone with syntax highlighting and Git integration (e.g. install [this repo](https://github.com/gbaptista/sublime-text-fennel) as a `bat` Custom Language)
 
 ## Scripting via embedded Fennel
 

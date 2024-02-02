@@ -11,6 +11,8 @@ Lists of:
 There are many different [ways to distribute](Distribution) Fennel code
 depending on the context.
 
+You can enhance the REPL by installing and configuring [readline](Readline).
+
 ## Lua Runtimes
 
 Fennel is officially supported on:

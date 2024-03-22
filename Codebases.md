@@ -97,3 +97,4 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fnx](https://github.com/gbaptista/fnx) A package manager for Fennel.
 * [fennel-ls](https://sr.ht/~xerool/fennel-ls/) Language Server for Fennel.
 * [fennel-highlight](https://github.com/firoxer/fennel-highlight) Convert Fennel (and Lua) to syntax highlighted HTML
+* [Shoulder Devil](https://git.sr.ht/~technomancy/shoulder-devil) Make your Fennel code worse. A lot worse.

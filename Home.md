@@ -94,8 +94,6 @@ A Fennel-LaTeX hello world:
 ```
 TeX expands the parameter of `\directfennel` before sending it to Fennel, which allows passing data from TeX to Lua:
 ```tex
-\def\directfennel#1{%
-  \directlua{require("fennel").install().eval("\luaescapestring{#1}")}}
 \def\greet#1{\directfennel{(tex.print "hello, ") (tex.print "#1")}}
 \greet{world}
 ```

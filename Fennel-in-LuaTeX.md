@@ -24,7 +24,9 @@ The following defines `\directfennel`, an analogous macro for embedding Fennel c
 \directfennel{(tex.print "hello, world")}
 ```
 
-(Assuming fennel.lua is somewhere LuaTeX can find, like the .tex file's directory). Calling `tex.print` sends data back to TeX: the macro `\directfennel{(some-code)}` expands to the text that was `tex.print`-ed while running (some-code). A Fennel-LaTeX hello world:
+This code assumes `fennel.lua` is somewhere LuaTeX can find it, like the .tex file's directory. The call to `tex.print` sends data back to TeX: the macro `\directfennel{(some-code)}` expands to the text that was `tex.print`-ed while running (some-code). 
+
+Here's A Fennel-LaTeX hello world showing how to use this macro:
 ```tex
 \documentclass{article}
 \def\directfennel#1{%
@@ -33,7 +35,8 @@ The following defines `\directfennel`, an analogous macro for embedding Fennel c
   \directfennel{(tex.print "hello, world")}
 \end{document}
 ```
-TeX expands the parameter of `\directfennel` before sending it to Fennel, which allows passing data from TeX to Lua:
+
+TeX expands the parameter of `\directlua` (and `\directfennel`) before sending it to the Lua interpreter. This allows passing data from TeX to Lua (and hence Fennel):
 ```tex
 \def\greet#1{\directfennel{(tex.print "hello, ") (tex.print "#1")}}
 \greet{world}

@@ -1,4 +1,4 @@
-`\directfennel`:
+## `\directfennel`:
 
 This defines `\directfennel`, a TeX macro like [\directlua](https://wiki.luatex.org/index.php/Writing_Lua_in_TeX), for embedding Fennel code within a `.tex` file:
 

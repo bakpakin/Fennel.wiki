@@ -7,12 +7,12 @@ From [the LuaTeX website](https://www.luatex.org/) "LuaTeX is an extended versio
 
 The main command for embedding Lua code within TeX is `\directlua`. From [the manual](https://ctan.org/pkg/luatex),
 
-"...the basic `\directlua` command that does the job is:
-```tex
-\directlua{tex.print("Hi there")}
-```
-You can put code between curly braces but if it’s a lot you can also put it in a file and load that
-file with the usual Lua commands." (p. 19)
+> "...the basic `\directlua` command that does the job is:
+> ```tex
+> \directlua{tex.print("Hi there")}
+> ```
+> You can put code between curly braces but if it’s a lot you can also put it in a file and load that
+> file with the usual Lua commands." (p. 19)
 
 
 The following defines `\directfennel`, an analogous macro for embedding Fennel code within a `.tex` file:

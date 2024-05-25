@@ -73,30 +73,8 @@ Use Fennel instead of Lua to configure/script your software:
 * [OpenResty REST API](https://github.com/christoph-frick/openresty-fennel-rest-api) (Example project for building a JSON REST API with Fennel on [OpenResty](https://openresty.org/en/))
 * [Neovim](https://neovim.io/) (It can be configured in Lua and thanks to [Hotpot](https://github.com/rktjmp/hotpot.nvim) you can use Fennel wherever Lua is supported (which is pretty much everywhere: plugins, colors, syntax, etc.))
 * [Spacehammer](https://github.com/agzam/spacehammer) (keyboard-driven workflows for Mac OS)
-* [LuaTex](https://www.luatex.org/). 
-This defines `\directfennel`, a TeX macro like [`\directlua`](https://wiki.luatex.org/index.php/Writing_Lua_in_TeX), for embedding Fennel code within a .tex file:
-```tex
-\def\directfennel#1{%
-  \directlua{require("fennel").install().eval("\luaescapestring{#1}")}}
-% example usage:
-\directfennel{(tex.print "hello, world")}
-```
-(Assuming `fennel.lua` is somewhere LuaTeX can find, like the .tex file's directory).
-Calling `tex.print` sends data back to TeX: the macro `\directfennel{(some-code)}` expands to the text that was `tex.print`-ed while running `(some-code)`. 
-A Fennel-LaTeX hello world:
-```tex
-\documentclass{article}
-\def\directfennel#1{%
-  \directlua{require("fennel").install().eval("\luaescapestring{#1}")}}
-\begin{document}
-  \directfennel{(tex.print "hello, world")}
-\end{document}
-```
-TeX expands the parameter of `\directfennel` before sending it to Fennel, which allows passing data from TeX to Lua:
-```tex
-\def\greet#1{\directfennel{(tex.print "hello, ") (tex.print "#1")}}
-\greet{world}
-```
+* [LuaTex](Fennel-in-LuaTeX). LuaTeX is a fork of the TeX typesetting system with hooks for Lua integration. LuaTeX contains an embedded Lua interpreter, so it can run Fennel code. See the [Fennel in LuaTeX wiki page](Fennel-in-LuaTeX) for details.
+
 
 ## Support / more resources
 

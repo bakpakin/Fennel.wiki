@@ -1,6 +1,7 @@
 [LuaTeX](https://www.luatex.org/) is a version of the [TeX typesetting system](https://en.wikipedia.org/wiki/TeX) with an embedded Lua interpreter and customization points. 
 
-From [the LuaTeX website](https://www.luatex.org/) "LuaTeX is an extended version of [pdfTeX](http://www.pdftex.org/) using [Lua](http://www.lua.org/) as an embedded scripting language. The [LuaTeX](https://gitlab.lisn.upsaclay.fr/texlive/luatex.git) project's main objective is to provide an open and configurable variant of TeX while at the same time offering downward compatibility."
+From [the LuaTeX website](https://www.luatex.org/) 
+> "LuaTeX is an extended version of [pdfTeX](http://www.pdftex.org/) using [Lua](http://www.lua.org/) as an embedded scripting language. The [LuaTeX](https://gitlab.lisn.upsaclay.fr/texlive/luatex.git) project's main objective is to provide an open and configurable variant of TeX while at the same time offering downward compatibility."
 
 
 # `\directfennel`: inserting Fennel code directly in a `.tex` file

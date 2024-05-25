@@ -1,6 +1,21 @@
-## `\directfennel`:
+[LuaTeX](https://www.luatex.org/) is a version of the [TeX typesetting system](https://en.wikipedia.org/wiki/TeX) with an embedded Lua interpreter and customization points. 
 
-This defines `\directfennel`, a TeX macro like [\directlua](https://wiki.luatex.org/index.php/Writing_Lua_in_TeX), for embedding Fennel code within a `.tex` file:
+From [the LuaTeX website](https://www.luatex.org/) "LuaTeX is an extended version of [pdfTeX](http://www.pdftex.org/) using [Lua](http://www.lua.org/) as an embedded scripting language. The [LuaTeX](https://gitlab.lisn.upsaclay.fr/texlive/luatex.git) project's main objective is to provide an open and configurable variant of TeX while at the same time offering downward compatibility."
+
+
+# `\directfennel`: inserting Fennel code directly in a `.tex` file
+
+The main command for embedding Lua code within TeX is `\directlua`. From [the manual](https://ctan.org/pkg/luatex),
+
+"...the basic `\directlua` command that does the job is:
+```tex
+\directlua{tex.print("Hi there")}
+```
+You can put code between curly braces but if it’s a lot you can also put it in a file and load that
+file with the usual Lua commands." (p. 19)
+
+
+The following defines `\directfennel`, an analogous macro for embedding Fennel code within a `.tex` file:
 
 ```tex
 \def\directfennel#1{%

@@ -25,6 +25,7 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 
 * [lume](lume) - general-purpose utility library
 * [Cljlib](cljlib) - library that implements Clojure core functions
+* [SQLite](sqlite) - easy SQL database
 * TODO: luafun, lunatest, and others
 * TODO: database access?
 

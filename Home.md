@@ -42,7 +42,8 @@ Fennel does not work on these due to bugs in the Lua implementations:
 * [guile-lua-rebirth](https://gitlab.com/NalaGinrut/guile-lua-rebirth/-/issues/8) (Guile)
 
 This only means that they cannot run the Fennel compiler. Code written
-in Fennel and then AOT-compiled to Lua will usually work fine.
+in Fennel and then AOT-compiled to Lua will usually work fine, except
+on Guile where almost nothing works.
 
 ## Tools
 

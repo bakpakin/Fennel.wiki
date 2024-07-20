@@ -2,15 +2,18 @@
 
 Ever since moving off github, we have been accepting contributions
 either thru `git send-email` or github PRs, or even (in trivial cases)
-just as patches in a pastebin over IRC. None of these are really great
-contribution flows.
+just as patches in a pastebin over IRC. All of these have serious downsides.
 
 We have played with the idea of using [git-pr][1] for accepting
 contributions. It's pretty good, but it has serious permissions bugs
 we encountered with very basic usage. Also it requires a completely
-separate SSH server, which means it doesn't work with our current
-hosting provider. In addition, it uses `ssh` rather than real git
-remotes, which has pros and cons.
+separate SSH server instead of using `openssh`, which means it doesn't
+work with our current hosting provider. In addition, it uses `ssh`
+rather than real git remotes, which has pros and cons.
+
+The real valuable insight of `git-pr` is the fact that review comments
+can exist as comments in commits that apply on top of the initial
+contribution.
 
 We have been thinking about what a solution looks like that actually
 does use git remotes. There's [a simple implementation of this][2]

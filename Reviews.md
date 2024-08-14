@@ -13,7 +13,8 @@ rather than real git remotes, which has pros and cons.
 
 The real valuable insight of `git-pr` is the fact that review comments
 can exist as comments in commits that apply on top of the initial
-contribution.
+contribution. This allows a review flow to be built on top of existing
+primitives with minimal moving parts.
 
 We have been thinking about what a solution looks like that actually
 does use git remotes. There's [a simple implementation of this][2]
@@ -72,6 +73,11 @@ What data do we have to store?
 Identify users by their SSH key.
 * Can we collapse multiple keys into a single user? or alias keys together?
 * Meta-repo that stores key alias mappings?
+
+* Preventing abuse
+  * Size limit for commits and branches
+  * Rate limiting
+  * Key bans; IP bans?
 
 ## Well?
 

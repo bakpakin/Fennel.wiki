@@ -3,19 +3,23 @@
 Fennel is currently packaged & maintained on the following systems:
 (If you're aware of others, please add them herein!)
 
-* [Alpine Linux](https://pkgs.alpinelinux.org/package/edge/community/x86/fennel) (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
-* [Arch Linux](https://archlinux.org/packages/extra/any/fennel/) (Maintainer: George Rawlinson)
-* [Debian](https://salsa.debian.org/seabass/fennel) (Still a work in progress)
+## Mainline
+
 * [Fedora](https://packages.fedoraproject.org/pkgs/fennel/fennel/) (Maintainer: Michel Salim)
 * [FreeBSD](https://www.freshports.org/lang/fennel) (Maintainer: Joe Mingrone <jrm@FreeBSD.org>)
-* [Gentoo dm9pZCAq overlay](https://github.com/gentoo-mirror/dm9pZCAq/tree/master/dev-lang/fennel) (Maintainer: dm9pZCAq)
+* [Gentoo](https://packages.gentoo.org/packages/dev-lang/fennel) (Maintainer: Maciej Barć)
 * [Guix](https://packages.guix.gnu.org/packages/fennel/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
-* [Luarocks](https://luarocks.org/modules/fennel/fennel) (Maintainer: Jesse Wertheim <jaawerth@proton.me>)
 * [Nix](https://search.nixos.org/packages?query=fennel) (Maintainer: Gabriel Fontes a.k.a. misterio77) - package name is `luaPackages.fennel`
-* [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)
-* [Pacstall](https://github.com/pacstall/pacstall-programs/blob/master/packages/fennel/fennel.pacscript) (Maintainer: wizard-28 <<wiz28@protonmail.com>>) (works on Debian-based distros)
 
+## 3rd-party / WIP
+
+* [Alpine Linux](https://pkgs.alpinelinux.org/package/edge/community/x86/fennel) (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
+* [Arch Linux](https://archlinux.org/packages/extra/any/fennel/) (Maintainer: George Rawlinson)
+* [Debian](https://salsa.debian.org/bandali/fennel) (Still a work in progress, help wanted)
+* [Luarocks](https://luarocks.org/modules/fennel/fennel) (Maintainer: Jesse Wertheim <jaawerth@proton.me>)
+* [Pacstall](https://github.com/pacstall/pacstall-programs/blob/master/packages/fennel/fennel.pacscript) (Maintainer: wizard-28 <<wiz28@protonmail.com>>) (works on Debian-based distros)
+* [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)
 
 # For Packagers:
 

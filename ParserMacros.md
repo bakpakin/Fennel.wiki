@@ -6,11 +6,11 @@ started in the issue tracker but has outgrown that format and would
 benefit from a more structured design document.)
 
 It would be useful in some cases for code to be able to emit tables
-which print thru `fennelview` as literals but have some special
+which print thru `fennel.view` as literals but have some special
 behavior attached to them. For instance, if you wanted to implement a
 set, you can do this presently with a table that has a special
 metatable attached to it, but you would want it still to be able to
-round-trip thru `fennelview` and the parser and get a set back on the
+round-trip thru `fennel.view` and the parser and get a set back on the
 other side. This requires parser macros.
 
 This feature was previously discussed as "reader macros" but since
@@ -91,7 +91,7 @@ field name containing the macro function is fixed.)
 ## Compilation
 
 The goal here is to have metadata-enhanced tables which can be
-roundtripped thru fennelview and the parser back and forth. The table
+roundtripped thru fennel.view and the parser back and forth. The table
 with its metadata should be available to regular macros which are
 passed values coming from parser macros, but it also needs to compile
 to Lua output which preserves the metadata.

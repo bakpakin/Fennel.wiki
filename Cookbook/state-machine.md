@@ -61,6 +61,6 @@
     " " (parsers.begin str (+ i 1) results) ; consume all leading space
     char (parsers.base str i results))) ; then transition to base state
 
-(local view (require :fennelview))
+(local view (require :fennel.view))
 (print (view (parsers.begin (table.concat arg " ") 1 [""])))
 ```

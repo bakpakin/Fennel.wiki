@@ -2,7 +2,6 @@ Parse a file and determine the length of all the functions inside it.
 
 ```fennel
 (local fennel (require :fennel))
-(local v (require :fennelview))
 
 (fn walk-tree [root f custom-iterator] ; stolen from fennel.utils
   (fn walk [iterfn parent idx node]

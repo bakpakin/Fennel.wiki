@@ -16,7 +16,7 @@ Fennel is currently packaged & maintained on the following systems:
 
 * [Alpine Linux](https://pkgs.alpinelinux.org/package/edge/community/x86/fennel) (Maintainer: Will Sinatra <wpsinatra@gmail.com>)
 * [Arch Linux](https://archlinux.org/packages/extra/any/fennel/) (Maintainer: George Rawlinson)
-* [Debian](https://salsa.debian.org/bandali/fennel) (Still a work in progress, help wanted)
+* [Debian/Ubuntu](https://apt.technomancy.us) (Maintainer: Phil Hagelberg)
 * [Luarocks](https://luarocks.org/modules/fennel/fennel) (Maintainer: Jesse Wertheim <jaawerth@proton.me>)
 * [Pacstall](https://github.com/pacstall/pacstall-programs/blob/master/packages/fennel/fennel.pacscript) (Maintainer: wizard-28 <<wiz28@protonmail.com>>) (works on Debian-based distros)
 * [openSUSE](https://build.opensuse.org/package/show/openSUSE:Factory/lua-fennel) (Maintainer: Fabio Pesari)

@@ -42,7 +42,7 @@ Here's a example of how to do that using the
             :print #(out (icollect [_ x (ipairs [$...])] (tostring x)))})
 
 ;; put the repl inside a coroutine
-(local repl (coroutine.create fennel.repl))
+(local repl (coroutine.create (partial fennel.repl)))
 
 ;; start it using the options table
 (coroutine.resume repl {:readChunk coroutine.yield

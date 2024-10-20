@@ -5,6 +5,7 @@ Fennel is currently packaged & maintained on the following systems:
 
 ## Mainline
 
+* [Debian testing/unstable](https://packages.debian.org/sid/fennel) (Maintainer: Phil Hagelberg)
 * [Fedora](https://packages.fedoraproject.org/pkgs/fennel/fennel/) (Maintainer: Michel Salim)
 * [FreeBSD](https://www.freshports.org/lang/fennel) (Maintainer: Joe Mingrone <jrm@FreeBSD.org>)
 * [Gentoo](https://packages.gentoo.org/packages/dev-lang/fennel) (Maintainer: Maciej Barć)

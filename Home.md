@@ -24,7 +24,6 @@ Fennel works but isn't officially supported on these Lua implementations:
 
 * [Fengari](https://fengari.io/) (Javascript runtime)
 * [RaptorJIT](https://github.com/raptorjit/raptorjit/) (LuaJIT fork)
-* [Cobalt](https://github.com/SquidDev/Cobalt) (Java virtual machine)
 * [gopher-lua](https://github.com/yuin/gopher-lua) (Golang)
 
 You can also use it with these bindings to PUC:
@@ -36,10 +35,18 @@ You can also use it with these bindings to PUC:
 Fennel does not work on these due to bugs in the Lua implementations:
 
 * [luerl](https://github.com/rvirding/luerl/issues/91) (Erlang runtime)
-* [luaj](https://github.com/luaj/luaj/issues/6) (Java virtual machine)
+* [Cobalt](https://github.com/SquidDev/Cobalt) (Java virtual machine)
+* [LuaJ](https://github.com/luaj/luaj/issues/6) (Java virtual machine)
 * [rembulan](https://github.com/mjanicek/rembulan/issues/17) (Java virtual machine)
 * [moonsharp](https://github.com/moonsharp-devs/moonsharp/issues/285) (.NET runtime)
 * [guile-lua-rebirth](https://gitlab.com/NalaGinrut/guile-lua-rebirth/-/issues/8) (Guile)
+
+On the JVM, LuaJ and Rembulan are abandonware; they have basic
+string-handling bugs that cause Fennel to fail. Cobalt is an actively
+developed LuaJ fork and has fixed the showstopper bugs, but it's not a
+general-purpose Lua implementation; it's purpose-built just to support
+a specific Minecraft mod and lacks a package system and basic I/O functions.
+You can use it to run Fennel code, but it requires [some tricks](https://git.sr.ht/~technomancy/fennel.clj).
 
 This only means that they cannot run the Fennel compiler. Code written
 in Fennel and then AOT-compiled to Lua will usually work fine, except

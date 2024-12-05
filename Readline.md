@@ -14,7 +14,7 @@ enables user-friendly features, such as:
 ### Requirements for readline support
 
   * GNU Readline (installation steps vary for different operating systems, but you may already have it!)
-  * [readline.lua](https://pjb.com.au/comp/lua/readline.html) Lua bindings to libreadline
+  * [readline.lua](https://peterbillam.gitlab.io/pjb_lua/lua/readline.html) Lua bindings to libreadline
 
 The best way to get readline.lua is to install it with your system's package
 manager, but if you can't do that you can use LuaRocks, which will fetch the
@@ -57,7 +57,7 @@ session, add the following to your `~/.fennelrc` with your desired filename:
 
 See the readline.lua documentation for information on its API, most notably
 other parameters that can be set via
-[rl.set_options](https://pjb.com.au/comp/lua/readline.html#set_options).
+[rl.set_options](https://peterbillam.gitlab.io/pjb_lua/lua/readline.html#set_options).
 
 ```fennel
 ;; persist repl history

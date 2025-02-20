@@ -68,6 +68,7 @@ These tools support Fennel right out of the box:
 * [fennel-ls](https://sr.ht/~xerool/fennel-ls/) A language server for intelligent editing of the Fennel Programming Language
 * [fennel-language-server](https://github.com/rydesun/fennel-language-server) Fennel language server protocol (LSP) support, written in Rust.
 * [scintilla](https://scintilla.org) is a text editor component that contains [an LPeg grammar for Fennel](https://github.com/orbitalquark/scintillua/blob/default/lexers/fennel.lua)
+* [deps](https://gitlab.com/andreyorst/deps.fnl) a dependency and PATH manager for Fennel.
 
 These tools support Fennel with some manual tweaks:
 

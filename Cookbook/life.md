@@ -5,6 +5,10 @@ Left click to set a cell; right click to advance a frame.
 
 See it [running](https://tic80.com/play?cart=656).
 
+Below is possibly the simplest implementation possible; the version at
+the link above has several additional features including the ability
+to change the rules in the middle of a simulation.
+
 ```fennel
 ;; author: technomancy
 ;; script: fennel

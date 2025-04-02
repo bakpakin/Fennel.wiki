@@ -73,6 +73,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [Just Browsing](https://github.com/telent/just) a rudimentary web browser (simple wrapper around [WebkitGTK](https://webkitgtk.org/), using [LGI](https://github.com/pavouk/lgi/))
 * [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
 * [SquirtleCI](https://git.sr.ht/~technomancy/squirtleci/) A tool to view CircleCI pipeline results from the shell.
+* [OFS](https://git.sr.ht/~technomancy/ofs) A tool to post theater event times to the Fediverse.
 
 ## Libraries
 

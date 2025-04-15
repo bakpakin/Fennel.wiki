@@ -74,6 +74,8 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [monocle](https://gitlab.com/Durrendal/monocle.git) Simple RSS/Atom feed puller
 * [SquirtleCI](https://git.sr.ht/~technomancy/squirtleci/) A tool to view CircleCI pipeline results from the shell.
 * [OFS](https://git.sr.ht/~technomancy/ofs) A tool to post theater event times to the Fediverse.
+* [technomancy search](https://git.sr.ht/~technomancy/search) A hyper-personalized search engine
+* [fedibot club](https://git.sr.ht/~technomancy/fedibot-club) A site to make cool and fun bots for the fediverse
 
 ## Libraries
 
@@ -88,6 +90,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fspec](https://github.com/gbaptista/fspec) A wrapper that tweaks LuaUnit for testing
 * [faith](https://git.sr.ht/~technomancy/faith) Fennel Advanced Interactive Testing Helper (port of lunatest)
 * [modest](https://github.com/esbudylin/modest) Musical harmony library.
+* [capabilities](https://git.sr.ht/~technomancy/capabilities.fnl) Object capabilities and sandboxing.
 
 ## Tools for working with Fennel code
 

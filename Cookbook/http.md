@@ -113,15 +113,18 @@ certificate verification, which makes it unsafe to use out of the
 box. It's recommended not to use this unless you are knowledgeable
 about TLS and are able to ensure the settings you choose are safe.
 
-## fennel-http
+## fnl-http
 
 https://gitlab.com/andreyorst/fnl-http
 
 This one is written in Fennel! Unfortunately it does not support
-HTTPS, only HTTP.
+HTTPS, only HTTP/1.1.
 
 ### pros
 * sensible and pleasant API
+* request and response streaming
+* built-in JSON parsing and encoding
+* asynchronous API (can do multiple requests "at once")
 
 ### cons
 * no HTTPS encryption

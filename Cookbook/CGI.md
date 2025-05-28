@@ -33,8 +33,8 @@ it will work for you too.
   (print "Location: /survey/thanks.html\n"))
 ```
 
-Note that not all HTTP servers support CGI; in particular
-[nginx](https://nginx.org/en/) lacks this feature.
+Note that not all HTTP servers support CGI; Caddy and
+[nginx](https://nginx.org/en/) lack this feature.
 
 For a more detailed look at how static HTML and CGI can work together,
 see [this blog post about the Fennel survey](https://technomancy.us/196)

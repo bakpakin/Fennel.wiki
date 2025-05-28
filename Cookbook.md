@@ -13,7 +13,8 @@ spice called Fennel](https://www.seriouseats.com/roundups/fennel-recipes).
 * [HTTP Request](http)
 * [HTML Generation](html)
 * [CGI](CGI)
-* TODO: other HTTP clients, openresty stuff?
+* [min-web-fennel](https://git.sr.ht/~technomancy/min-web-fennel) - example repo with oauth login
+* TODO: fengari example?
 
 ## Applications
 

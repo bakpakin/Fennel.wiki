@@ -79,6 +79,7 @@ See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fen
 * [fennel-lang.org](https://git.sr.ht/~technomancy/fennel-lang.org) The web site for Fennel itself; includes HTML generation and in-browser REPL with Fengari/JS integration.
 * [technomancy search](https://git.sr.ht/~technomancy/search) A hyper-personalized search engine
 * [fedibot club](https://git.sr.ht/~technomancy/fedibot-club) A site to make cool and fun bots for the fediverse
+* [min-web-fennel](https://oauth-demo.technomancy.us/) A demo of how to use OAuth to delegate login functionality into a web app
 
 ## Libraries
 

@@ -43,7 +43,7 @@ access to a number of useful static analysis features.
 
 ## Extending editors with Fennel
 
-* NeoVim: [hotpot](https://github.com/rktjmp/hotpot.nvim), [tangerine](https://github.com/udayvir-singh/tangerine.nvim) or [aniseed](https://github.com/Olical/aniseed)
+* NeoVim: [hotpot](https://github.com/rktjmp/hotpot.nvim), [tangerine](https://github.com/udayvir-singh/tangerine.nvim) or [nfnl](https://github.com/Olical/nfnl)
 * [Kakoune: luar](https://github.com/gustavo-hms/luar)
 
 [1]: https://github.com/technomancy/lite-xl

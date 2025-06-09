@@ -30,7 +30,7 @@ much concern for long-term readability.
 * [Planetquake](https://actuallyalys.itch.io/planetquake)
 * [Spooks-Be-Gone, LLC](https://actuallyalys.itch.io/spooks-be-gone-llc)
 
-See the [Minimal LÖVE skeleton](https://gitlab.com/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on [LÖVE](https://love2d.org)
+See the [Minimal LÖVE skeleton](https://codeberg.org/alexjgriffith/min-love2d-fennel) to serve as a starting point for making a new Fennel game on LÖVE.
 
 ## TIC-80 Games
 

@@ -99,5 +99,5 @@ TODO: someone should write this who uses luarocks!
 [pengbot]: https://git.sr.ht/~technomancy/pengbot
 [luastatic]: https://github.com/ers35/luastatic
 [love2d]: https://love2d.org
-[love2d-min]: https://gitlab.com/alexjgriffith/min-love2d-fennel
+[love2d-min]: https://codeberg.org/alexjgriffith/min-love2d-fennel
 [itchio]: https://itch.io

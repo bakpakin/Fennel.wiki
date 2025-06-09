@@ -92,5 +92,5 @@ require("fennel").dofile("main.fnl")
 Then run `love .` in that directory.
 
 Note that for a real game using LÖVE you should use the
-[min-fennel-love2d](https://gitlab.com/alexjgriffith/min-love2d-fennel)
+[min-fennel-love2d](https://codeberg.org/alexjgriffith/min-love2d-fennel)
 starter repo which includes its own repl already.

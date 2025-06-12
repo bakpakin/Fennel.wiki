@@ -14,7 +14,7 @@ The function `html` will be accepting a table and return a DOM node that we can 
 
 - The first item in the table is a string that's turned into a node using [`document.createElement`](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement). 
 - The second item is a key-value table that represents the attributes of the node and are created using [`document.createAttribute`](https://developer.mozilla.org/en-US/docs/Web/API/Document/createAttribute).
-- The third item is optonal, but it can be another sequential table or a string.
+- The third item is optional, but it can be another sequential table or a string.
 
 The third item can be another sequential table. This makes it easy for us to create a node tree:
 

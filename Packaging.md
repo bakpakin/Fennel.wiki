@@ -12,6 +12,7 @@ Fennel is currently packaged & maintained on the following systems:
 * [Guix](https://packages.guix.gnu.org/packages/fennel/) (Maintainer: Paul A. Patience)
 * [Homebrew](https://formulae.brew.sh/formula/fennel) (Maintainer: François-Xavier Coudert)
 * [Nix](https://search.nixos.org/packages?query=fennel) (Maintainer: Gabriel Fontes a.k.a. misterio77) - package name is `luaPackages.fennel`
+* [OpenBSD](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/lang/fennel/) (Maintainer: Omar Polo)
 
 ## 3rd-party / WIP
 
